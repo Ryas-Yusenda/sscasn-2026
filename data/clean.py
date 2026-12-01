@@ -8,7 +8,8 @@ jenis_formasi = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
     "lokasi_formasi": ["papua"],
-    "nama_jabatan": ["Analis Kebijakan Ahli Pertama"]
+    "nama_jabatan": ["Analis Kebijakan Ahli Pertama"],
+    "persyaratan": ["body mass index"]
 }
 
 data_dir = Path(__file__).parent

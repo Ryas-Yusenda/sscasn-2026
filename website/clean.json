@@ -6487,7 +6487,7 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true
     },
     {
         "id": "81a4376c-2879-47bc-91d8-55d8fd4ef0d3",
