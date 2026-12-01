@@ -1,33 +1,34 @@
 # Formasi Informatika
 
-PWA statis untuk mencari formasi CPNS jenis umum yang menerima pendidikan S-1 Informatika.
+PWA untuk mencari formasi CPNS umum yang menerima S-1 Informatika. Mendukung pencarian, filter instansi, detail formasi, dan akses offline.
 
-## Menjalankan secara lokal
-
-Dari folder utama proyek, jalankan:
+## Jalankan lokal
 
 ```powershell
 python -m http.server 8000 --directory website
 ```
 
-Buka <http://localhost:8000>. Server lokal diperlukan agar data JSON dan service worker dapat dimuat.
+Buka <http://localhost:8000>.
 
-## Memperbarui data
-
-Simpan sumber data SSCASN sebagai `data/formasi.json`, lalu jalankan dari folder utama:
+## Perbarui data manual
 
 ```powershell
+python -m pip install requests
+python data/scrape.py
 python data/clean.py
 ```
 
-Script menghasilkan `data/clean.json` untuk penggunaan lokal dan `website/clean.json` untuk situs yang dipublikasikan. Commit `website/clean.json` bersama perubahan lainnya agar data terbaru masuk ke deployment.
+Hasil untuk deployment tersedia di `website/clean.json`; waktu pembaruan ada di `website/last-updated.json`.
 
-## Deploy ke Cloudflare Pages
+## Deploy dan pembaruan otomatis
 
-1. Push proyek ke GitHub dan buat proyek **Pages** baru dengan menghubungkan repository tersebut.
-2. Atur **Root directory** ke `website`.
-3. Biarkan **Build command** kosong karena situs ini tidak memerlukan proses build.
-4. Atur **Build output directory** ke `.`.
-5. Simpan pengaturan dan jalankan deployment.
+Hubungkan repository ke Cloudflare Pages dengan pengaturan berikut:
 
-Pastikan `website/clean.json` sudah ada dan ikut di-commit sebelum deployment. Folder `data/` tidak perlu dipublikasikan.
+| Pengaturan | Nilai |
+| --- | --- |
+| Framework preset | None |
+| Root directory | `website` |
+| Build command | Kosong |
+| Build output directory | `.` |
+
+Workflow [`.github/workflows/update-formasi.yml`](.github/workflows/update-formasi.yml) memperbarui data setiap 3 jam (UTC), lalu meng-commit hasilnya. Aktifkan **Settings → Actions → General → Workflow permissions → Read and write permissions**. Commit pada branch yang terhubung akan memicu deployment Cloudflare Pages.
