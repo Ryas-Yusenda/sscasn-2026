@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 
@@ -9,6 +10,7 @@ data_dir = Path(__file__).parent
 input_file = data_dir / "formasi.json"
 output_file = data_dir / "clean.json"
 website_output_file = data_dir.parent / "website" / "clean.json"
+last_updated_file = data_dir.parent / "website" / "last-updated.json"
 
 with input_file.open(encoding="utf-8") as file:
     formasi_data = json.load(file)
@@ -27,4 +29,13 @@ for destination in (output_file, website_output_file):
     with destination.open("w", encoding="utf-8") as file:
         json.dump(hasil, file, ensure_ascii=False, indent=4)
 
-print(f"{len(hasil)} data disimpan ke {output_file} dan {website_output_file}")
+last_updated = {
+    "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+}
+with last_updated_file.open("w", encoding="utf-8") as file:
+    json.dump(last_updated, file, ensure_ascii=False, indent=4)
+
+print(
+    f"{len(hasil)} data disimpan ke {output_file} dan {website_output_file}; "
+    f"waktu pembaruan dicatat di {last_updated_file}"
+)
