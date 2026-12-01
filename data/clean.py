@@ -9,7 +9,6 @@ JENIS_FORMASI = "UMUM"
 HIDDEN_FIELD_LABELS = {
     "persyaratan": ["body mass index"],
     "lokasi_formasi": ["papua"],
-    "nama_jabatan": ["Analis Kebijakan Ahli Pertama"],
     "nama_pendidikan": ["S-1 ILMU KESEJAHTERAAN SOSIAL"],
 }
 
