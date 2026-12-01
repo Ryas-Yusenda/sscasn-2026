@@ -1,136 +1,140 @@
 <!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#123c35">
-    <meta name="description" content="Jelajahi formasi CPNS untuk pendidikan S-1 Informatika.">
-    <title>Formasi Informatika</title>
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="icon" href="./icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./styles.css">
-    <script src="./app.js" defer></script>
-  </head>
-  <body>
-    <div class="update-banner" aria-live="polite">
-      <span>Data terakhir diperbarui</span>
-      <time id="last-updated">Memuat waktu pembaruan...</time>
-    </div>
-    <header class="site-header">
-      <a class="brand" href="./" aria-label="Formasi Informatika, beranda">
-        <span class="brand-mark" aria-hidden="true">F</span>
-        <span>Formasi<span class="brand-accent">Informatika</span></span>
-      </a>
-      <span class="header-tag">CPNS · UMUM</span>
-    </header>
 
-    <main>
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">SELEKSI CASN NASIONAL 2026</p>
-        <h1 id="page-title">Temukan formasi<br><span>yang cocok untukmu.</span></h1>
-        <p class="intro-copy">Daftar formasi untuk pendidikan S-1 Informatika. Cari posisi, instansi, atau lokasi penempatan.</p>
-        <div class="summary" aria-live="polite">
-          <div class="summary-item">
-            <strong id="result-count">—</strong>
-            <span>formasi ditemukan</span>
-          </div>
-          <div class="summary-divider" aria-hidden="true"></div>
-          <div class="summary-item">
-            <strong id="vacancy-count">—</strong>
-            <span>total kebutuhan</span>
-          </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c35">
+  <meta name="description" content="Jelajahi formasi CPNS untuk pendidikan S-1 Informatika.">
+  <title>Formasi Informatika</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+  <div class="update-banner" aria-live="polite">
+    <span>Data terakhir diperbarui</span>
+    <time id="last-updated">Memuat waktu pembaruan...</time>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Formasi Informatika, beranda">
+      <span>Formasi<span class="brand-accent">Informatika</span></span>
+    </a>
+    <span class="header-tag">CPNS · UMUM</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">SELEKSI CASN NASIONAL 2026</p>
+      <h1 id="page-title">Temukan formasi<br><span>yang cocok untukmu.</span></h1>
+      <p class="intro-copy">Daftar formasi untuk pendidikan S-1 Informatika. Cari posisi, instansi, atau lokasi penempatan.</p>
+      <div class="summary" aria-live="polite">
+        <div class="summary-item">
+          <strong id="result-count">—</strong>
+          <span>formasi ditemukan</span>
         </div>
-      </section>
-
-      <section class="agency-summary" aria-labelledby="agency-summary-title">
-        <div class="agency-summary-heading">
-          <div>
-            <p class="eyebrow">RINGKASAN FORMASI</p>
-            <h2 id="agency-summary-title">Kebutuhan per instansi</h2>
-          </div>
-          <p class="agency-summary-total">
-            <span>Total kebutuhan</span>
-            <strong id="agency-summary-total">—</strong>
-          </p>
+        <div class="summary-divider" aria-hidden="true"></div>
+        <div class="summary-item">
+          <strong id="vacancy-count">—</strong>
+          <span>total kebutuhan</span>
         </div>
-        <div class="agency-table-scroll">
-          <table class="agency-table">
-            <caption class="sr-only">Jumlah formasi dan kebutuhan yang dibuka per instansi, termasuk persentase dari total kebutuhan.</caption>
-            <thead>
-              <tr>
-                <th scope="col">Instansi</th>
-                <th scope="col">Jumlah formasi</th>
-                <th scope="col">Jumlah dibuka (% dari total)</th>
-              </tr>
-            </thead>
-            <tbody id="agency-summary-body">
-              <tr><td colspan="3">Memuat ringkasan instansi...</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section class="results" aria-labelledby="results-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">JELAJAHI PELUANG</p>
-            <h2 id="results-title">Daftar formasi</h2>
-          </div>
-          <label class="sort-control" for="sort-filter">
-            <span>Urutkan</span>
-            <select id="sort-filter">
-              <option value="name">Nama jabatan</option>
-              <option value="vacancies">Jumlah kebutuhan</option>
-              <option value="salary">Gaji tertinggi</option>
-            </select>
-          </label>
-        </div>
-
-        <form class="filters" id="filters">
-          <label class="search-field" for="search-input">
-            <span class="sr-only">Cari formasi</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <circle cx="10.8" cy="10.8" r="6.8"></circle>
-              <path d="m16 16 4.5 4.5"></path>
-            </svg>
-            <input id="search-input" type="search" placeholder="Cari jabatan, instansi, atau lokasi..." autocomplete="off">
-          </label>
-          <label class="agency-field" for="agency-filter">
-            <span class="sr-only">Filter berdasarkan instansi</span>
-            <select id="agency-filter">
-              <option value="">Semua instansi</option>
-            </select>
-          </label>
-          <button class="reset-button" id="reset-filters" type="reset">Reset</button>
-        </form>
-
-        <p class="data-status" id="data-status" role="status">Memuat data formasi...</p>
-        <div class="formasi-grid" id="formasi-list" aria-live="polite"></div>
-        <div class="empty-state" id="empty-state" hidden>
-          <span aria-hidden="true">⌕</span>
-          <h3>Belum ada hasil</h3>
-          <p>Coba ubah kata kunci atau reset filter untuk melihat semua formasi.</p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>Formasi S-1 Informatika · Jenis formasi umum</span>
-      <span>Data bersumber dari <a href="https://sscasn.bkn.go.id/" target="_blank" rel="noreferrer">SSCASN</a></span>
-    </footer>
-
-    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title" aria-describedby="detail-description">
-      <div class="dialog-header">
-        <div>
-          <p class="eyebrow">RINCIAN FORMASI</p>
-          <h2 id="detail-title"></h2>
-          <p class="dialog-agency" id="detail-description"></p>
-        </div>
-        <button class="dialog-close" id="close-dialog" type="button" aria-label="Tutup detail" autofocus>
-          <span aria-hidden="true">&times;</span>
-        </button>
       </div>
-      <div class="dialog-content" id="detail-content"></div>
-    </dialog>
-  </body>
+    </section>
+
+    <section class="agency-summary" aria-labelledby="agency-summary-title">
+      <div class="agency-summary-heading">
+        <div>
+          <p class="eyebrow">RINGKASAN FORMASI</p>
+          <h2 id="agency-summary-title">Kebutuhan per instansi</h2>
+        </div>
+        <p class="agency-summary-total">
+          <span>Total kebutuhan</span>
+          <strong id="agency-summary-total">—</strong>
+        </p>
+      </div>
+      <div class="agency-table-scroll">
+        <table class="agency-table">
+          <caption class="sr-only">Jumlah formasi dan kebutuhan yang dibuka per instansi, termasuk persentase dari total kebutuhan.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Instansi</th>
+              <th scope="col">Jumlah formasi</th>
+              <th scope="col">Jumlah dibuka (% dari total)</th>
+            </tr>
+          </thead>
+          <tbody id="agency-summary-body">
+            <tr>
+              <td colspan="3">Memuat ringkasan instansi...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">JELAJAHI PELUANG</p>
+          <h2 id="results-title">Daftar formasi</h2>
+        </div>
+        <label class="sort-control" for="sort-filter">
+          <span>Urutkan</span>
+          <select id="sort-filter">
+            <option value="name">Nama jabatan</option>
+            <option value="vacancies">Jumlah kebutuhan</option>
+            <option value="salary">Gaji tertinggi</option>
+          </select>
+        </label>
+      </div>
+
+      <form class="filters" id="filters">
+        <label class="search-field" for="search-input">
+          <span class="sr-only">Cari formasi</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+          <input id="search-input" type="search" placeholder="Cari jabatan, instansi, atau lokasi..." autocomplete="off">
+        </label>
+        <label class="agency-field" for="agency-filter">
+          <span class="sr-only">Filter berdasarkan instansi</span>
+          <select id="agency-filter">
+            <option value="">Semua instansi</option>
+          </select>
+        </label>
+        <button class="reset-button" id="reset-filters" type="reset">Reset</button>
+      </form>
+
+      <p class="data-status" id="data-status" role="status">Memuat data formasi...</p>
+      <div class="formasi-grid" id="formasi-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">⌕</span>
+        <h3>Belum ada hasil</h3>
+        <p>Coba ubah kata kunci atau reset filter untuk melihat semua formasi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Formasi S-1 Informatika · Jenis formasi umum</span>
+    <span>Data bersumber dari <a href="https://sscasn.bkn.go.id/" target="_blank" rel="noreferrer">SSCASN</a></span>
+  </footer>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title" aria-describedby="detail-description">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">RINCIAN FORMASI</p>
+        <h2 id="detail-title"></h2>
+        <p class="dialog-agency" id="detail-description"></p>
+      </div>
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Tutup detail" autofocus>
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <div class="dialog-content" id="detail-content"></div>
+  </dialog>
+</body>
+
 </html>

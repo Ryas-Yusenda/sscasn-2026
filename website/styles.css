@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
   color-scheme: light;
@@ -9,7 +9,7 @@
   --line: #e3e9e6;
   --paper: #f7f9f7;
   --white: #fff;
-  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -68,17 +68,6 @@ select {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  width: 35px;
-  height: 35px;
-  place-items: center;
-  color: white;
-  background: var(--green);
-  border-radius: 11px;
-  font-size: 18px;
-}
-
 .brand-accent {
   margin-left: 4px;
   color: #76967f;
@@ -117,7 +106,7 @@ main {
   width: 250px;
   height: 250px;
   background: radial-gradient(circle, #e1eee6 0, #eaf3ed 44%, transparent 70%);
-  content: "";
+  content: '';
   pointer-events: none;
   z-index: -1;
 }
@@ -137,7 +126,7 @@ p {
 h1,
 h2,
 .formasi-card h3 {
-  font-family: Manrope, "Segoe UI", sans-serif;
+  font-family: Manrope, 'Segoe UI', sans-serif;
 }
 
 h1 {
@@ -413,7 +402,7 @@ h2 {
   font-size: 12px;
 }
 
-.data-status[data-error="true"] {
+.data-status[data-error='true'] {
   color: #a63d35;
 }
 
@@ -430,7 +419,9 @@ h2 {
   border: 1px solid var(--line);
   border-radius: 13px;
   cursor: pointer;
-  transition: border-color 150ms ease, transform 150ms ease;
+  transition:
+    border-color 150ms ease,
+    transform 150ms ease;
 }
 
 .formasi-card:hover {
@@ -744,7 +735,7 @@ h2 {
   flex: 1;
   margin: 4px 0 0;
   color: #344a40;
-  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
   font-size: 12px;
   font-weight: 500;
   line-height: 1.7;

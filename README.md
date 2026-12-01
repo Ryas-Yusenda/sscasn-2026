@@ -24,11 +24,11 @@ Hasil untuk deployment tersedia di `website/clean.json`; waktu pembaruan ada di 
 
 Hubungkan repository ke Cloudflare Pages dengan pengaturan berikut:
 
-| Pengaturan | Nilai |
-| --- | --- |
-| Framework preset | None |
-| Root directory | `website` |
-| Build command | Kosong |
-| Build output directory | `.` |
+| Pengaturan             | Nilai     |
+| ---------------------- | --------- |
+| Framework preset       | None      |
+| Root directory         | `website` |
+| Build command          | Kosong    |
+| Build output directory | `.`       |
 
 Workflow [`.github/workflows/update-formasi.yml`](.github/workflows/update-formasi.yml) memperbarui data setiap 3 jam (UTC), lalu meng-commit hasilnya. Aktifkan **Settings → Actions → General → Workflow permissions → Read and write permissions**. Commit pada branch yang terhubung akan memicu deployment Cloudflare Pages.

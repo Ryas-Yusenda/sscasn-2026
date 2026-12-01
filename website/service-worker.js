@@ -1,55 +1,47 @@
-const CACHE_NAME = "formasi-informatika-v10";
+const CACHE_NAME = 'formasi-informatika-v10';
 const APP_ASSETS = [
-  "./",
-  "./index.html",
-  "./styles.css",
-  "./app.js",
-  "./manifest.webmanifest",
-  "./icon.svg",
-  "./clean.json",
-  "./last-updated.json",
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './manifest.webmanifest',
+  './icon.svg',
+  './clean.json',
+  './last-updated.json',
 ];
 const DATA_PATHS = new Set([
-  new URL("./clean.json", self.location.href).pathname,
-  new URL("./last-updated.json", self.location.href).pathname,
+  new URL('./clean.json', self.location.href).pathname,
+  new URL('./last-updated.json', self.location.href).pathname,
 ]);
 
-self.addEventListener("install", (event) => {
+self.addEventListener('install', (event) => {
+  event.waitUntil(cacheAppAssets().then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
   event.waitUntil(
-    cacheAppAssets()
-      .then(() => self.skipWaiting())
+    caches
+      .keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
   );
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
-      ))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener("fetch", (event) => {
+self.addEventListener('fetch', (event) => {
   const request = event.request;
-  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
 
   if (DATA_PATHS.has(new URL(request.url).pathname)) {
     event.respondWith(networkFirst(request));
     return;
   }
 
-  if (request.mode === "navigate") {
-    event.respondWith(
-      fetch(request).catch(() => caches.match("./index.html"))
-    );
+  if (request.mode === 'navigate') {
+    event.respondWith(fetch(request).catch(() => caches.match('./index.html')));
     return;
   }
 
-  event.respondWith(
-    caches.match(request).then((cached) => cached || fetch(request))
-  );
+  event.respondWith(caches.match(request).then((cached) => cached || fetch(request)));
 });
 
 async function networkFirst(request) {
@@ -72,7 +64,7 @@ async function cacheAppAssets() {
   for (const asset of APP_ASSETS) {
     const url = new URL(asset, self.location.href);
     const freshUrl = new URL(url);
-    freshUrl.searchParams.set("precache", CACHE_NAME);
+    freshUrl.searchParams.set('precache', CACHE_NAME);
 
     const response = await fetch(freshUrl);
     if (!response.ok) {
