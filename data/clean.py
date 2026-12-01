@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -7,9 +8,12 @@ PENDIDIKAN = "S-1 INFORMATIKA"
 JENIS_FORMASI = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
-    "persyaratan": ["body mass index"],
-    "lokasi_formasi": ["papua"],
-    "nama_pendidikan": ["S-1 ILMU KESEJAHTERAAN SOSIAL"],
+    "persyaratan": [r"body mass index"],
+    "lokasi_formasi": [
+        r"papua",
+        r"Badan Gizi Nasional \| KPPG Kelas I (?!Sumatera Utara\b)[^|]+ \|",
+    ],
+    "nama_pendidikan": [r"S-1 ILMU KESEJAHTERAAN SOSIAL"],
 }
 
 data_dir = Path(__file__).parent
@@ -31,12 +35,14 @@ for item in formasi:
     ):
         continue
 
-    hidden_reasons = [
-        f"{field}: {label}"
-        for field, labels in HIDDEN_FIELD_LABELS.items()
-        for label in labels
-        if label.casefold() in str(item.get(field) or "").casefold()
-    ]
+    hidden_reasons = []
+    for field, patterns in HIDDEN_FIELD_LABELS.items():
+        field_value = str(item.get(field) or "")
+        for pattern in patterns:
+            match = re.search(pattern, field_value, re.IGNORECASE)
+            if match:
+                hidden_reasons.append(f"{field}: {match.group()}")
+
     hasil_item = {**item, "is_hidden": bool(hidden_reasons)}
     if hidden_reasons:
         hasil_item["is_hidden_reason"] = hidden_reasons
