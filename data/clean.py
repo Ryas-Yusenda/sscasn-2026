@@ -3,13 +3,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-pendidikan = "S-1 INFORMATIKA"
-jenis_formasi = "UMUM"
+PENDIDIKAN = "S-1 INFORMATIKA"
+JENIS_FORMASI = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
     "lokasi_formasi": ["papua"],
     "nama_jabatan": ["Analis Kebijakan Ahli Pertama"],
-    "persyaratan": ["body mass index"]
+    "persyaratan": ["body mass index"],
+    "nama_pendidikan": ["S-1 BIOLOGI"],
 }
 
 data_dir = Path(__file__).parent
@@ -25,8 +26,8 @@ formasi = formasi_data.get("data", [])
 hasil = []
 for item in formasi:
     if (
-        item.get("jenis_formasi") != jenis_formasi
-        or pendidikan
+        item.get("jenis_formasi") != JENIS_FORMASI
+        or PENDIDIKAN
         not in [nama.strip() for nama in (item.get("nama_pendidikan") or "").split("|")]
     ):
         continue
