@@ -45,16 +45,6 @@ const FIELD_LABELS = {
   lokasi_formasi_id: 'ID Lokasi Formasi',
 };
 
-const HIDDEN_FIELD_LABELS = {
-  lokasi_formasi: ['papua'],
-};
-
-function isHiddenByConfig(item) {
-  return Object.entries(HIDDEN_FIELD_LABELS).some(([field, patterns]) =>
-    patterns.some((pattern) => new RegExp(pattern, 'i').test(String(item[field] ?? ''))),
-  );
-}
-
 function formatNumber(value) {
   return new Intl.NumberFormat('id-ID').format(Number(value) || 0);
 }
@@ -376,11 +366,7 @@ function updateResults() {
       .map(normalize)
       .join(' ');
 
-    return (
-      (!query || searchable.includes(query)) &&
-      (!agency || item.instansi === agency) &&
-      !isHiddenByConfig(item)
-    );
+    return (!query || searchable.includes(query)) && (!agency || item.instansi === agency);
   });
 
   const sortBy = elements.sort.value;
@@ -469,8 +455,7 @@ function populateJabatanSummary() {
   elements.jabatanSummaryTotal.textContent = formatNumber(totalOpenings);
 
   const rows = [...totals.entries()].sort(
-    ([jabatanA, totalA], [jabatanB, totalB]) =>
-      totalB - totalA || jabatanA.localeCompare(jabatanB, 'id'),
+    ([jabatanA, totalA], [jabatanB, totalB]) => totalB - totalA || jabatanA.localeCompare(jabatanB, 'id'),
   );
   elements.jabatanSummaryBody.replaceChildren();
 
@@ -515,8 +500,7 @@ async function loadFormasi() {
     populateJabatanSummary();
     populateAgencies();
     updateResults();
-    const visibleCount = formasi.filter((item) => !isHiddenByConfig(item)).length;
-    elements.status.textContent = `Total ${formatNumber(formasi.length)} / ${formatNumber(visibleCount)} Ditampilkan.`;
+    elements.status.textContent = `${formatNumber(formasi.length)} data siap ditampilkan.`;
   } catch (error) {
     elements.status.textContent = `Gagal memuat data: ${error.message}`;
     elements.status.dataset.error = 'true';
