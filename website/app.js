@@ -1,0 +1,380 @@
+const DATA_URL = "./clean.json";
+
+const elements = {
+  list: document.querySelector("#formasi-list"),
+  status: document.querySelector("#data-status"),
+  empty: document.querySelector("#empty-state"),
+  resultCount: document.querySelector("#result-count"),
+  vacancyCount: document.querySelector("#vacancy-count"),
+  search: document.querySelector("#search-input"),
+  agency: document.querySelector("#agency-filter"),
+  sort: document.querySelector("#sort-filter"),
+  filters: document.querySelector("#filters"),
+  dialog: document.querySelector("#detail-dialog"),
+  dialogTitle: document.querySelector("#detail-title"),
+  dialogAgency: document.querySelector("#detail-description"),
+  dialogContent: document.querySelector("#detail-content"),
+  closeDialog: document.querySelector("#close-dialog"),
+};
+
+let formasi = [];
+
+const FIELD_LABELS = {
+  event_id: "ID Seleksi",
+  nama_event: "Nama Seleksi",
+  rekrutmen_id: "ID Rekrutmen",
+  jenis_pengadaan: "Jenis Pengadaan",
+  jenis_formasi: "Jenis Formasi",
+  jabatan_kode: "Kode Jabatan",
+  nama_jabatan: "Nama Jabatan",
+  group_pendidikan: "Kelompok Pendidikan",
+  nama_pendidikan: "Pendidikan",
+  lokasi_formasi: "Lokasi Formasi",
+  is_disabilitas: "Formasi Disabilitas",
+  usia_min: "Usia Minimum",
+  usia_max: "Usia Maksimum",
+  penghasilan_min: "Penghasilan Minimum",
+  penghasilan_max: "Penghasilan Maksimum",
+  is_butuh_str: "Membutuhkan STR",
+  mandatory: "Wajib",
+  jenis_formasi_id: "ID Jenis Formasi",
+  jenis_formasi_nama: "Nama Jenis Formasi",
+  jabatan_id: "ID Jabatan",
+  lokasi_formasi_id: "ID Lokasi Formasi",
+};
+
+function formatNumber(value) {
+  return new Intl.NumberFormat("id-ID").format(Number(value) || 0);
+}
+
+function formatSalary(value) {
+  if (value == null || value === "") return "Tidak dicantumkan";
+  return `Rp${formatNumber(value)}`;
+}
+
+function normalize(value) {
+  return String(value ?? "").toLocaleLowerCase("id-ID");
+}
+
+function formatLabel(key) {
+  return FIELD_LABELS[key] || key
+    .replace(/_/g, " ")
+    .replace(/\b\w/g, (letter) => letter.toLocaleUpperCase("id-ID"));
+}
+
+function createValueNode(value) {
+  if (value === null || value === undefined || value === "") {
+    const empty = document.createElement("span");
+    empty.className = "detail-empty";
+    empty.textContent = "Tidak dicantumkan";
+    return empty;
+  }
+
+  if (Array.isArray(value)) {
+    if (value.length === 0) {
+      const empty = document.createElement("span");
+      empty.className = "detail-empty";
+      empty.textContent = "Tidak ada data";
+      return empty;
+    }
+
+    const list = document.createElement("ul");
+    list.className = "detail-list";
+    for (const entry of value) {
+      const listItem = document.createElement("li");
+      listItem.append(
+        entry !== null && typeof entry === "object"
+          ? createObjectDetails(entry)
+          : createValueNode(entry)
+      );
+      list.append(listItem);
+    }
+    return list;
+  }
+
+  if (typeof value === "object") {
+    return createObjectDetails(value);
+  }
+
+  const text = document.createElement("span");
+  text.textContent = typeof value === "boolean" ? (value ? "Ya" : "Tidak") : String(value);
+  return text;
+}
+
+function createObjectDetails(object) {
+  const details = document.createElement("dl");
+  details.className = "detail-grid";
+
+  for (const [key, value] of Object.entries(object)) {
+    if (key === "id" || key.endsWith("_id")) continue;
+
+    const row = document.createElement("div");
+    row.className = "detail-row";
+
+    const label = document.createElement("dt");
+    label.textContent = formatLabel(key);
+    const content = document.createElement("dd");
+    content.append(
+      key === "persyaratan" && Array.isArray(value)
+        ? createRequirementList(value)
+        : createValueNode(value)
+    );
+
+    row.append(label, content);
+    details.append(row);
+  }
+
+  return details;
+}
+
+function createRequirementList(requirements) {
+  const list = document.createElement("ol");
+  list.className = "requirement-list";
+
+  for (const [index, entry] of requirements.entries()) {
+    const requirement = entry && typeof entry === "object" ? entry : { nama: entry };
+    const card = document.createElement("li");
+    card.className = "requirement-card";
+
+    const heading = document.createElement("div");
+    heading.className = "requirement-heading";
+
+    const number = document.createElement("span");
+    number.className = "requirement-number";
+    number.textContent = String(index + 1).padStart(2, "0");
+    heading.append(number);
+
+    const title = document.createElement("h4");
+    title.className = "requirement-title";
+    title.textContent = requirement.nama || `Persyaratan ${index + 1}`;
+    heading.append(title);
+
+    if (requirement.mandatory === 1 || requirement.mandatory === "1") {
+      const status = document.createElement("span");
+      status.className = "requirement-status";
+      status.textContent = "Wajib";
+      heading.append(status);
+    } else if (requirement.mandatory === 0 || requirement.mandatory === "0") {
+      const status = document.createElement("span");
+      status.className = "requirement-status requirement-status-optional";
+      status.textContent = "Opsional";
+      heading.append(status);
+    }
+
+    card.append(heading);
+
+    const additionalDetails = Object.fromEntries(
+      Object.entries(requirement).filter(([key, value]) =>
+        key !== "nama"
+        && key !== "mandatory"
+        && key !== "id"
+        && !key.endsWith("_id")
+        && value !== null
+        && value !== ""
+      )
+    );
+    if (Object.keys(additionalDetails).length > 0) {
+      const extra = document.createElement("div");
+      extra.className = "requirement-extra";
+      extra.append(createObjectDetails(additionalDetails));
+      card.append(extra);
+    }
+
+    list.append(card);
+  }
+
+  return list;
+}
+
+function openDetails(item) {
+  elements.dialogTitle.textContent = item.nama_jabatan || "Detail formasi";
+  elements.dialogAgency.textContent = item.instansi || "Instansi tidak dicantumkan";
+  elements.dialogContent.replaceChildren(createObjectDetails(item));
+  elements.dialog.showModal();
+}
+
+function createIcon(path, secondPath) {
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  icon.setAttribute("viewBox", "0 0 24 24");
+  icon.setAttribute("aria-hidden", "true");
+
+  const first = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  first.setAttribute("d", path);
+  icon.append(first);
+
+  if (secondPath) {
+    const second = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    second.setAttribute("d", secondPath);
+    icon.append(second);
+  }
+
+  return icon;
+}
+
+function createDetail(path, value, secondPath) {
+  const detail = document.createElement("p");
+  detail.className = "card-detail";
+  detail.append(createIcon(path, secondPath));
+
+  const text = document.createElement("span");
+  text.textContent = value || "Tidak dicantumkan";
+  detail.append(text);
+  return detail;
+}
+
+function createCard(item) {
+  const card = document.createElement("article");
+  card.className = "formasi-card";
+  card.tabIndex = 0;
+  card.setAttribute("role", "button");
+  card.setAttribute("aria-haspopup", "dialog");
+  card.setAttribute(
+    "aria-label",
+    `Lihat detail ${item.nama_jabatan || "formasi"} - ${item.instansi || "instansi"}`
+  );
+  card.addEventListener("click", () => openDetails(item));
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openDetails(item);
+    }
+  });
+
+  const top = document.createElement("div");
+  top.className = "card-topline";
+
+  const title = document.createElement("h3");
+  title.textContent = item.nama_jabatan || "Jabatan tidak dicantumkan";
+  top.append(title);
+
+  const badge = document.createElement("span");
+  badge.className = "vacancy-badge";
+  badge.textContent = `${formatNumber(item.jumlah)} kebutuhan`;
+  top.append(badge);
+  card.append(top);
+
+  const agency = document.createElement("p");
+  agency.className = "agency-name";
+  agency.textContent = item.instansi || "Instansi tidak dicantumkan";
+  card.append(agency);
+
+  card.append(
+    createDetail(
+      "M12 21s7-5.3 7-12a7 7 0 1 0-14 0c0 6.7 7 12 7 12Z",
+      item.lokasi_formasi,
+      "M12 9a2.5 2.5 0 1 0 0 .01Z"
+    )
+  );
+  card.append(
+    createDetail(
+      "M12 8v4l2.5 1.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+      `Usia ${item.usia_min ?? "—"}–${item.usia_max ?? "—"} tahun`
+    )
+  );
+
+  const meta = document.createElement("div");
+  meta.className = "card-meta";
+  const salary = document.createElement("span");
+  salary.append("Gaji ");
+  const salaryValue = document.createElement("strong");
+  salaryValue.textContent = `${formatSalary(item.penghasilan_min)} – ${formatSalary(item.penghasilan_max)}`;
+  salary.append(salaryValue);
+  meta.append(salary);
+
+  const type = document.createElement("span");
+  type.append("Jenis ");
+  const typeValue = document.createElement("strong");
+  typeValue.textContent = item.jenis_formasi || "—";
+  type.append(typeValue);
+  meta.append(type);
+  card.append(meta);
+
+  return card;
+}
+
+function updateResults() {
+  const query = normalize(elements.search.value.trim());
+  const agency = elements.agency.value;
+  const matches = formasi.filter((item) => {
+    const searchable = [
+      item.nama_jabatan,
+      item.instansi,
+      item.lokasi_formasi,
+      item.jobdesc,
+    ].map(normalize).join(" ");
+
+    return (!query || searchable.includes(query)) && (!agency || item.instansi === agency);
+  });
+
+  const sortBy = elements.sort.value;
+  matches.sort((a, b) => {
+    if (sortBy === "vacancies") return (Number(b.jumlah) || 0) - (Number(a.jumlah) || 0);
+    if (sortBy === "salary") return (Number(b.penghasilan_max) || 0) - (Number(a.penghasilan_max) || 0);
+    return String(a.nama_jabatan || "").localeCompare(String(b.nama_jabatan || ""), "id");
+  });
+
+  elements.list.replaceChildren(...matches.map(createCard));
+  elements.resultCount.textContent = formatNumber(matches.length);
+  elements.vacancyCount.textContent = formatNumber(
+    matches.reduce((total, item) => total + (Number(item.jumlah) || 0), 0)
+  );
+  elements.empty.hidden = matches.length > 0;
+}
+
+function populateAgencies() {
+  const agencies = [...new Set(formasi.map((item) => item.instansi).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, "id"));
+
+  for (const name of agencies) {
+    const option = document.createElement("option");
+    option.value = name;
+    option.textContent = name;
+    elements.agency.append(option);
+  }
+}
+
+async function loadFormasi() {
+  try {
+    const response = await fetch(DATA_URL);
+    if (!response.ok) {
+      throw new Error(`Permintaan data gagal (HTTP ${response.status}).`);
+    }
+
+    const data = await response.json();
+    if (!Array.isArray(data)) {
+      throw new Error("Format clean.json tidak sesuai: data harus berupa array.");
+    }
+
+    formasi = data;
+    populateAgencies();
+    updateResults();
+    elements.status.textContent = `${formatNumber(formasi.length)} data siap ditampilkan.`;
+  } catch (error) {
+    elements.status.textContent = `Gagal memuat data: ${error.message}`;
+    elements.status.dataset.error = "true";
+    elements.resultCount.textContent = "0";
+    elements.vacancyCount.textContent = "0";
+    elements.empty.hidden = false;
+  }
+}
+
+elements.search.addEventListener("input", updateResults);
+elements.agency.addEventListener("change", updateResults);
+elements.sort.addEventListener("change", updateResults);
+elements.filters.addEventListener("reset", () => {
+  requestAnimationFrame(updateResults);
+});
+elements.closeDialog.addEventListener("click", () => elements.dialog.close());
+elements.dialog.addEventListener("click", (event) => {
+  if (event.target === elements.dialog) elements.dialog.close();
+});
+
+loadFormasi();
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js").catch((error) => {
+      console.error("Service worker registration failed:", error);
+    });
+  });
+}

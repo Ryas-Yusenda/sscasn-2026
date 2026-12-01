@@ -1,0 +1,19 @@
+{
+  "name": "Formasi Informatika",
+  "short_name": "Formasi IT",
+  "description": "Jelajahi formasi CPNS untuk pendidikan S-1 Informatika.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9f7",
+  "theme_color": "#123c35",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

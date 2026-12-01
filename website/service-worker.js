@@ -1,0 +1,80 @@
+const CACHE_NAME = "formasi-informatika-v6";
+const APP_ASSETS = [
+  "./",
+  "./index.html",
+  "./styles.css",
+  "./app.js",
+  "./manifest.webmanifest",
+  "./icon.svg",
+  "./clean.json",
+];
+const DATA_PATH = new URL("./clean.json", self.location.href).pathname;
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    cacheAppAssets()
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener("fetch", (event) => {
+  const request = event.request;
+  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+
+  if (new URL(request.url).pathname === DATA_PATH) {
+    event.respondWith(networkFirst(request));
+    return;
+  }
+
+  if (request.mode === "navigate") {
+    event.respondWith(
+      fetch(request).catch(() => caches.match("./index.html"))
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(request).then((cached) => cached || fetch(request))
+  );
+});
+
+async function networkFirst(request) {
+  try {
+    const response = await fetch(request);
+    if (response.ok) {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch (error) {
+    const cached = await caches.match(request);
+    if (cached) return cached;
+    throw error;
+  }
+}
+
+async function cacheAppAssets() {
+  const cache = await caches.open(CACHE_NAME);
+  for (const asset of APP_ASSETS) {
+    const url = new URL(asset, self.location.href);
+    const freshUrl = new URL(url);
+    freshUrl.searchParams.set("precache", CACHE_NAME);
+
+    const response = await fetch(freshUrl);
+    if (!response.ok) {
+      throw new Error(`Failed to cache app asset: ${asset} (${response.status})`);
+    }
+
+    await cache.put(url, response);
+  }
+}
