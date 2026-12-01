@@ -7,8 +7,8 @@ pendidikan = "S-1 INFORMATIKA"
 jenis_formasi = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
-    # "lokasi_formasi": ["papua"],
-    # "nama_jabatan": ["Analis Kebijakan Ahli Pertama"]
+    "lokasi_formasi": ["papua"],
+    "nama_jabatan": ["Analis Kebijakan Ahli Pertama"]
 }
 
 data_dir = Path(__file__).parent
