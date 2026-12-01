@@ -1,5 +1,7 @@
 # Formasi Informatika
 
+[![Update formasi](https://github.com/Ryas-Yusenda/sscasn-2026/actions/workflows/update-formasi.yml/badge.svg?branch=main)](https://github.com/Ryas-Yusenda/sscasn-2026/actions/workflows/update-formasi.yml)
+
 PWA untuk mencari formasi CPNS umum yang menerima S-1 Informatika. Mendukung pencarian, filter instansi, detail formasi, dan akses offline.
 
 ## Jalankan lokal
