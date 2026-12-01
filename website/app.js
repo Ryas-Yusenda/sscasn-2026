@@ -121,7 +121,7 @@ function createObjectDetails(object) {
   let salaryRangeRendered = false;
 
   for (const [key, value] of Object.entries(object)) {
-    if (key === "id" || key.endsWith("_id") || key === "is_disabilitas") continue;
+    if (key === "id" || key.endsWith("_id") || key === "is_disabilitas" || key === "periode") continue;
     if (key === "usia_min" || key === "usia_max") {
       if (ageRangeRendered) continue;
       ageRangeRendered = true;
@@ -147,7 +147,7 @@ function createObjectDetails(object) {
 
     const content = key === "persyaratan" && Array.isArray(value)
       ? createRequirementList(value)
-      : key === "nama_pendidikan" && typeof value === "string" && /informatika/i.test(value)
+      : key === "nama_pendidikan" && typeof value === "string" && /S-1\s+INFORMATIKA/i.test(value)
         ? createEducationValue(value)
         : createValueNode(value);
     appendDetailRow(details, formatLabel(key), content);
@@ -159,8 +159,8 @@ function createObjectDetails(object) {
 function createEducationValue(value) {
   const content = document.createElement("span");
 
-  for (const part of value.split(/(informatika)/gi)) {
-    if (part.toLocaleLowerCase("id-ID") === "informatika") {
+  for (const part of value.split(/(S-1\s+INFORMATIKA)/gi)) {
+    if (/^S-1\s+INFORMATIKA$/i.test(part)) {
       const highlighted = document.createElement("strong");
       highlighted.className = "education-highlight";
       highlighted.textContent = part;
