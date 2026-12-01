@@ -339,6 +339,13 @@ function createCard(item) {
   agency.textContent = item.instansi || 'Instansi tidak dicantumkan';
   card.append(agency);
 
+  if (item.is_hidden_reason?.[0]) {
+    const reason = document.createElement('span');
+    reason.className = 'hidden-reason-badge';
+    reason.textContent = `Alasan disembunyikan: ${item.is_hidden_reason[0]}`;
+    card.append(reason);
+  }
+
   card.append(
     createDetail(
       'M12 21s7-5.3 7-12a7 7 0 1 0-14 0c0 6.7 7 12 7 12Z',

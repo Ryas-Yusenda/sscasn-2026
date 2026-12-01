@@ -638,6 +638,21 @@ h2 {
   line-height: 1.5;
 }
 
+.hidden-reason-badge {
+  display: inline-flex;
+  max-width: 100%;
+  margin-bottom: 12px;
+  padding: 5px 10px;
+  color: #a32626;
+  background: #fce8e8;
+  border: 1px solid #f4caca;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
 .card-detail {
   display: flex;
   gap: 9px;

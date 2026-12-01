@@ -7,9 +7,9 @@ PENDIDIKAN = "S-1 INFORMATIKA"
 JENIS_FORMASI = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
+    "persyaratan": ["body mass index"],
     "lokasi_formasi": ["papua"],
     "nama_jabatan": ["Analis Kebijakan Ahli Pertama"],
-    "persyaratan": ["body mass index"],
     "nama_pendidikan": ["S-1 BIOLOGI"],
 }
 
