@@ -32,12 +32,16 @@ for item in formasi:
     ):
         continue
 
-    is_hidden = any(
-        label.casefold() in str(item.get(field) or "").casefold()
+    hidden_reasons = [
+        f"{field}: {label}"
         for field, labels in HIDDEN_FIELD_LABELS.items()
         for label in labels
-    )
-    hasil.append({**item, "is_hidden": is_hidden})
+        if label.casefold() in str(item.get(field) or "").casefold()
+    ]
+    hasil_item = {**item, "is_hidden": bool(hidden_reasons)}
+    if hidden_reasons:
+        hasil_item["is_hidden_reason"] = hidden_reasons
+    hasil.append(hasil_item)
 
 for destination in (output_file, website_output_file):
     destination.parent.mkdir(parents=True, exist_ok=True)

@@ -474,7 +474,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "24a27436-86fe-4099-bbef-053b870eac7d",
@@ -527,7 +530,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "255d1d6d-e8e8-49c5-a340-ef1dd130da31",
@@ -951,7 +957,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "41ad5ad1-1ae5-4716-b971-a1fa3021ca3b",
@@ -1216,7 +1225,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "5cab6321-427d-420e-93b4-1d3222cc9864",
@@ -1640,7 +1652,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "6ea9bc4a-4a85-436a-aff9-7e478a30c439",
@@ -1852,7 +1867,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "7e331456-fa85-4843-bddf-7a32571e2eb2",
@@ -2223,7 +2241,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "9218e325-ee39-42fa-94bb-859c581016b0",
@@ -2859,7 +2880,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "b343984b-3a85-4f78-8af0-46aee8926f19",
@@ -2912,7 +2936,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "b58d40fb-6de5-41fd-b763-53b61992c793",
@@ -3336,7 +3363,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "d9ab9e8e-d154-451f-a50a-97ab61f7c176",
@@ -4343,7 +4373,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "ff467c8e-3bc4-41d5-93f5-8c2fa03c8782",
@@ -4396,7 +4429,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "00fd7292-37ac-43c7-bf25-398e843d635e",
@@ -5325,7 +5361,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "53a08d56-4d94-41bf-9911-0ae4edd6ca24",
@@ -5457,7 +5496,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "67cf75d4-81aa-42b5-9134-4f1ae4eae9df",
@@ -6487,7 +6529,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "persyaratan: body mass index"
+        ]
     },
     {
         "id": "81a4376c-2879-47bc-91d8-55d8fd4ef0d3",
@@ -7059,7 +7104,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "00a31fa5-0c92-41e4-abf7-ba5c3deafa12",
@@ -7147,7 +7195,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "03c12db5-4704-4d21-a164-2b92802875f4",
@@ -7191,7 +7242,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "04429276-52ed-4b6a-824f-d8c8c4dc2c41",
@@ -7411,7 +7465,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "0c1a5ad7-3e9a-4a3b-8a2d-6c8095116c6e",
@@ -7587,7 +7645,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "0dbbefd1-d41a-42d6-867c-7caffac79353",
@@ -7719,7 +7780,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "10f182f8-4aa1-4134-926c-75ee0a10b601",
@@ -7763,7 +7827,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "14f2e05d-bf3c-4f82-b47c-770293625b35",
@@ -7807,7 +7874,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "1615215f-ca18-4422-a1da-a1ddc903fa78",
@@ -7851,7 +7921,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "16777404-e4a2-431c-92ab-b1c2868150a7",
@@ -7939,7 +8012,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "17a2fd16-7b34-4a8e-aa11-cb4a9d40e3f5",
@@ -8115,7 +8191,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "18db02a7-8ddc-4c66-94a5-f51354015218",
@@ -8159,7 +8238,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "191164ff-33e0-40d7-8986-eac4dc89f913",
@@ -8203,7 +8286,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "19363baa-b1c1-4834-98b4-93ab56fa9f59",
@@ -8247,7 +8333,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "19f6ba6d-d0f0-43b6-938c-b6d1ca4f218a",
@@ -8291,7 +8380,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "1af03b81-06a0-42b8-b414-10445daa7b65",
@@ -8335,7 +8427,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "1c413ffb-9da7-4655-8a32-b9a6f6f86803",
@@ -8511,7 +8606,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "2011b3c6-33df-4feb-bfc4-37679d853711",
@@ -8643,7 +8741,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "25308e8f-2b57-485e-9b78-691574813800",
@@ -8907,7 +9008,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "2b754831-fb55-402e-895a-0822dc001971",
@@ -8951,7 +9055,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "2b957121-d476-47b3-b2ee-6f4a4166c700",
@@ -9347,7 +9455,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "39a97877-1464-4139-9219-7e7408ad5347",
@@ -9435,7 +9546,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "3ae9fda2-4759-421f-8438-addc83515d88",
@@ -9479,7 +9593,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "3b7819fa-3b16-43a8-bfba-40b2835ee2b4",
@@ -9567,7 +9685,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "3cf45bd4-ac45-4687-adaf-0bef32ed1986",
@@ -9699,7 +9820,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "3f335f97-182a-40df-b9ea-422b99b871be",
@@ -9875,7 +9999,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "440086c5-36e0-402d-905a-17a37df0de70",
@@ -9919,7 +10046,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "44370bb4-c3c5-40aa-8f7b-324d0dc2f550",
@@ -10007,7 +10137,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "4636e482-c00d-4a6b-ab38-772c9609905e",
@@ -10051,7 +10184,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "467b179c-71a9-472e-8424-2fbf9a1da09a",
@@ -10095,7 +10232,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "473a4476-84a9-4b13-9853-dbb96d8fd0fd",
@@ -10139,7 +10279,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "4a1c5307-0ace-4e08-8c0f-379f456f7ded",
@@ -10227,7 +10370,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "4a40d853-ff50-445a-a6ca-2f418114c87a",
@@ -10315,7 +10461,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "5138407f-e69e-4daa-9234-ecf48bfe1e36",
@@ -10403,7 +10552,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "52e9fa37-a513-4115-aa47-15f9dc5f6074",
@@ -10447,7 +10599,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "57bd5cde-1225-4597-a2c8-0488f7fc506c",
@@ -10535,7 +10690,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "5b503e4a-545d-40dd-b0f4-630998736535",
@@ -10579,7 +10737,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "5c08ac7c-2d22-47e2-9e26-7314fbc69061",
@@ -10799,7 +10960,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "65de2b1f-a5cf-4261-99d5-f6c42fdb695f",
@@ -10887,7 +11051,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "6687b48d-b9df-46da-9a25-af04186dd1c5",
@@ -11151,7 +11318,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "6c8e178f-0bcb-4bf9-8ba1-cf1e0eec2204",
@@ -11459,7 +11629,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "71c62915-7cb6-44b9-a15b-e46197333235",
@@ -11503,7 +11676,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "71d96d30-83d3-4309-b5cf-e089e7b70312",
@@ -11547,7 +11723,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "72c608fe-7552-46c2-9355-fcc6af75c831",
@@ -11635,7 +11815,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "752d9b8c-e71a-4f06-b08d-49684c777872",
@@ -11723,7 +11906,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "79f5142e-9208-48ce-b1ab-16240e8055ca",
@@ -11811,7 +11997,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "7ad18dad-1231-4a8e-8fe1-c93a0545be6d",
@@ -11987,7 +12176,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "7fe58f05-cd32-4408-a068-099439865c0c",
@@ -12075,7 +12267,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "81a1ebb6-c4b6-48e6-8f89-8db660c0d7ad",
@@ -12339,7 +12534,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "89364f1b-040a-4b37-b7e7-223efd45b786",
@@ -12427,7 +12625,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "8a4447f9-b9da-44d9-a97a-e6fabe3ecdbd",
@@ -12515,7 +12717,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "8b1c403c-d4db-4a38-ab75-d784a7b04d1c",
@@ -12559,7 +12765,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "8c806216-7321-4ac1-bd24-2325f0910573",
@@ -12603,7 +12812,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "8ce45b94-76ca-4202-b344-b9a4b05563f7",
@@ -12647,7 +12859,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "8fa5dc3b-7bb4-4acf-84c8-8b1306e8e063",
@@ -12779,7 +12995,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "964e95f7-d7bf-4087-a0b4-e54b16156519",
@@ -12823,7 +13043,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "96615963-d696-4062-9971-7023a420c7a6",
@@ -12911,7 +13134,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "9812bf52-328a-429c-b810-cfe1679ddf80",
@@ -12955,7 +13182,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "98a46d41-2615-4348-a587-3330ba263ff1",
@@ -13131,7 +13361,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "9b70d535-1d89-4cc4-bf6e-0ce92d943742",
@@ -13219,7 +13452,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "9bec1038-e1e5-4c61-a648-0d4b7b7b6cd1",
@@ -13395,7 +13631,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "a296625e-3767-40ef-8866-4a8bc935091e",
@@ -13483,7 +13723,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "a3122966-709b-4c4d-a9ba-bdb744cdd4aa",
@@ -13659,7 +13903,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "a564287b-75ce-49a2-b8ef-f3afd038f252",
@@ -13835,7 +14083,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "afc963d3-3b99-4e70-83ac-a7d984f7701e",
@@ -13967,7 +14218,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "b24a3a24-4522-4673-9f12-6b1456297851",
@@ -14143,7 +14397,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "b7af5003-d371-414a-b344-067483fc35d5",
@@ -14187,7 +14445,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "b7c041fc-a4e4-45d4-ba9e-d63fd30580e0",
@@ -14231,7 +14492,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "b9ae5c38-9eb7-4d1c-817a-e35d78b7eeb0",
@@ -14363,7 +14627,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "bdc76a6d-edad-4eda-b4da-cc7811fb325e",
@@ -14495,7 +14762,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "bf791a55-5b6d-4634-9478-f193bb00db34",
@@ -14627,7 +14897,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "c5624e44-8105-41b4-9c9e-f7c803b851ce",
@@ -14715,7 +14989,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "c7a6bbd5-695a-4824-bc7f-361192345eb7",
@@ -14803,7 +15080,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "c8fbc7f8-45e5-4a2f-b966-9195d09f8d1c",
@@ -14891,7 +15171,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "cc4b0a37-5732-4e9a-a9f6-739bef18d313",
@@ -14935,7 +15219,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "cd998282-00d7-47a2-b547-6984547939cd",
@@ -14979,7 +15267,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "cdb858f3-c197-4520-8797-1028365145f2",
@@ -15023,7 +15314,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "ce5c6006-fa8f-43d6-ac7e-86ebc9f2ddee",
@@ -15067,7 +15362,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "cfcb8690-12aa-49fb-b6cb-6b1908da8ff1",
@@ -15111,7 +15409,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "d00ceff5-7558-4479-a819-0a68ee9f9123",
@@ -15199,7 +15500,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "d22c4cc2-f9d5-4dd1-a740-1f491923136d",
@@ -15375,7 +15679,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "d3cf0176-c610-42b5-878f-a5e408ed0633",
@@ -15419,7 +15727,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "d4a7e8ef-0032-43bc-9415-58f863aabf85",
@@ -15551,7 +15862,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "d5b2f7f0-e1f3-4e44-aee5-1cbded04407d",
@@ -15595,7 +15909,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "dbc26db4-d6c9-415c-955f-059d1e1ebf9d",
@@ -15727,7 +16044,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "dce30240-3e6f-4015-a2ae-d138291fe1fe",
@@ -15815,7 +16136,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "dea6ea76-4493-4712-b73f-be1eb4eefb30",
@@ -15947,7 +16272,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "e1566761-d607-4f90-883b-0a65fa102dd1",
@@ -16035,7 +16364,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "e69faa47-6446-4e3c-9918-1abe00c5d7b5",
@@ -16123,7 +16455,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "e7b964b5-6363-4254-8e0d-f5f09ddbe2d2",
@@ -16255,7 +16590,11 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_jabatan: Analis Kebijakan Ahli Pertama",
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "e94e49c1-03b4-4971-9a4a-382955844411",
@@ -16343,7 +16682,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "edd4f343-a3d7-4094-93f3-9519cfd48bd0",
@@ -16563,7 +16905,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "f0c094ad-2660-4575-8b14-472e923d60d3",
@@ -16651,7 +16996,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 BIOLOGI"
+        ]
     },
     {
         "id": "f1f0bcdd-96a2-45df-bff4-a3d64e20f2e7",
@@ -17945,7 +18293,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "360b3ad3-954c-404b-a6ed-afdc9aee64ef",
@@ -17998,7 +18349,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": true
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "lokasi_formasi: papua"
+        ]
     },
     {
         "id": "41277bba-e8f3-4be5-83f3-1842f28e7bbf",
