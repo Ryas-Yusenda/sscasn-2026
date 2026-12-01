@@ -8,13 +8,17 @@ PENDIDIKAN = "S-1 INFORMATIKA"
 JENIS_FORMASI = "UMUM"
 
 HIDDEN_FIELD_LABELS = {
-    "persyaratan": [r"body mass index"],
+    "persyaratan": [
+        r"body mass index",
+    ],
     "lokasi_formasi": [
         r"papua",
         r"Badan Gizi Nasional \| KPPG Kelas I (?!Sumatera Utara\b)[^|]+ \|",
         r"Kementerian Kehutanan \| (?!.*\bSumatera Utara\b).*Tata Usaha",
     ],
-    "nama_pendidikan": [r"S-1 ILMU KESEJAHTERAAN SOSIAL"],
+    "nama_pendidikan": [
+        r"S-1 ILMU KESEJAHTERAAN SOSIAL",
+      ],
 }
 
 data_dir = Path(__file__).parent
