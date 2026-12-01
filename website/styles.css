@@ -68,6 +68,17 @@ select {
   text-decoration: none;
 }
 
+.brand-mark {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  place-items: center;
+  color: white;
+  background: var(--green);
+  border-radius: 11px;
+  font-size: 18px;
+}
+
 .brand-accent {
   margin-left: 4px;
   color: #76967f;
