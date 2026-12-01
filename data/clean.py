@@ -10,7 +10,7 @@ HIDDEN_FIELD_LABELS = {
     "persyaratan": ["body mass index"],
     "lokasi_formasi": ["papua"],
     "nama_jabatan": ["Analis Kebijakan Ahli Pertama"],
-    "nama_pendidikan": ["S-1 BIOLOGI"],
+    "nama_pendidikan": ["S-1 BIOLOGI", "S-1 ILMU HUKUM"],
 }
 
 data_dir = Path(__file__).parent
