@@ -8,6 +8,7 @@ const elements = {
   vacancyCount: document.querySelector('#vacancy-count'),
   search: document.querySelector('#search-input'),
   agency: document.querySelector('#agency-filter'),
+  showHidden: document.querySelector('#show-hidden'),
   sort: document.querySelector('#sort-filter'),
   filters: document.querySelector('#filters'),
   agencySummaryTotal: document.querySelector('#agency-summary-total'),
@@ -122,7 +123,15 @@ function createObjectDetails(object) {
   let salaryRangeRendered = false;
 
   for (const [key, value] of Object.entries(object)) {
-    if (key === 'id' || key.endsWith('_id') || key === 'is_disabilitas' || key === 'periode') continue;
+    if (
+      key === 'id' ||
+      key.endsWith('_id') ||
+      key === 'is_disabilitas' ||
+      key === 'is_hidden' ||
+      key === 'periode'
+    ) {
+      continue;
+    }
     if (key === 'usia_min' || key === 'usia_max') {
       if (ageRangeRendered) continue;
       ageRangeRendered = true;
@@ -359,9 +368,10 @@ function createCard(item) {
 }
 
 function updateResults() {
+  const displayedFormasi = getDisplayedFormasi();
   const query = normalize(elements.search.value.trim());
   const agency = elements.agency.value;
-  const matches = formasi.filter((item) => {
+  const matches = displayedFormasi.filter((item) => {
     const searchable = [item.nama_jabatan, item.instansi, item.lokasi_formasi, item.jobdesc]
       .map(normalize)
       .join(' ');
@@ -384,10 +394,16 @@ function updateResults() {
   elements.empty.hidden = matches.length > 0;
 }
 
-function populateAgencies() {
-  const agencies = [...new Set(formasi.map((item) => item.instansi).filter(Boolean))].sort((a, b) =>
-    a.localeCompare(b, 'id'),
+function getDisplayedFormasi() {
+  return formasi.filter((item) => elements.showHidden.checked || item.is_hidden !== true);
+}
+
+function populateAgencies(displayedFormasi) {
+  const selectedAgency = elements.agency.value;
+  const agencies = [...new Set(displayedFormasi.map((item) => item.instansi).filter(Boolean))].sort(
+    (a, b) => a.localeCompare(b, 'id'),
   );
+  elements.agency.replaceChildren(new Option('Semua instansi', ''));
 
   for (const name of agencies) {
     const option = document.createElement('option');
@@ -395,11 +411,13 @@ function populateAgencies() {
     option.textContent = name;
     elements.agency.append(option);
   }
+
+  elements.agency.value = agencies.includes(selectedAgency) ? selectedAgency : '';
 }
 
-function populateAgencySummary() {
+function populateAgencySummary(displayedFormasi) {
   const totals = new Map();
-  for (const item of formasi) {
+  for (const item of displayedFormasi) {
     const agency = item.instansi || 'Instansi tidak dicantumkan';
     const total = totals.get(agency) || { formasi: 0, dibuka: 0 };
     total.formasi += 1;
@@ -444,9 +462,9 @@ function populateAgencySummary() {
   }
 }
 
-function populateJabatanSummary() {
+function populateJabatanSummary(displayedFormasi) {
   const totals = new Map();
-  for (const item of formasi) {
+  for (const item of displayedFormasi) {
     const jabatan = item.nama_jabatan || 'Jabatan tidak dicantumkan';
     totals.set(jabatan, (totals.get(jabatan) || 0) + (Number(item.jumlah) || 0));
   }
@@ -483,6 +501,15 @@ function populateJabatanSummary() {
   }
 }
 
+function refreshDisplayedFormasi() {
+  const displayedFormasi = getDisplayedFormasi();
+  populateAgencies(displayedFormasi);
+  populateAgencySummary(displayedFormasi);
+  populateJabatanSummary(displayedFormasi);
+  updateResults();
+  elements.status.textContent = `${formatNumber(displayedFormasi.length)} data siap ditampilkan.`;
+}
+
 async function loadFormasi() {
   try {
     const response = await fetch(DATA_URL);
@@ -496,11 +523,7 @@ async function loadFormasi() {
     }
 
     formasi = data;
-    populateAgencySummary();
-    populateJabatanSummary();
-    populateAgencies();
-    updateResults();
-    elements.status.textContent = `${formatNumber(formasi.length)} data siap ditampilkan.`;
+    refreshDisplayedFormasi();
   } catch (error) {
     elements.status.textContent = `Gagal memuat data: ${error.message}`;
     elements.status.dataset.error = 'true';
@@ -547,9 +570,10 @@ async function loadLastUpdated() {
 
 elements.search.addEventListener('input', updateResults);
 elements.agency.addEventListener('change', updateResults);
+elements.showHidden.addEventListener('change', refreshDisplayedFormasi);
 elements.sort.addEventListener('change', updateResults);
 elements.filters.addEventListener('reset', () => {
-  requestAnimationFrame(updateResults);
+  requestAnimationFrame(refreshDisplayedFormasi);
 });
 elements.closeDialog.addEventListener('click', () => elements.dialog.close());
 elements.dialog.addEventListener('click', (event) => {

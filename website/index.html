@@ -129,12 +129,18 @@
           <input id="search-input" type="search" placeholder="Cari jabatan, instansi, atau lokasi..." autocomplete="off">
         </label>
         <label class="agency-field" for="agency-filter">
-          <span class="sr-only">Filter berdasarkan instansi</span>
+          <span>Instansi</span>
           <select id="agency-filter">
             <option value="">Semua instansi</option>
           </select>
         </label>
-        <button class="reset-button" id="reset-filters" type="reset">Reset</button>
+        <div class="filter-actions">
+          <label class="hidden-toggle" for="show-hidden">
+            <input id="show-hidden" type="checkbox">
+            <span>Tampilkan data tersembunyi</span>
+          </label>
+          <button class="reset-button" id="reset-filters" type="reset">Reset</button>
+        </div>
       </form>
 
       <p class="data-status" id="data-status" role="status">Memuat data formasi...</p>
