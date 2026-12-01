@@ -1,4 +1,4 @@
-const CACHE_NAME = "formasi-informatika-v8";
+const CACHE_NAME = "formasi-informatika-v9";
 const APP_ASSETS = [
   "./",
   "./index.html",
@@ -7,8 +7,12 @@ const APP_ASSETS = [
   "./manifest.webmanifest",
   "./icon.svg",
   "./clean.json",
+  "./last-updated.json",
 ];
-const DATA_PATH = new URL("./clean.json", self.location.href).pathname;
+const DATA_PATHS = new Set([
+  new URL("./clean.json", self.location.href).pathname,
+  new URL("./last-updated.json", self.location.href).pathname,
+]);
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -31,7 +35,7 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
 
-  if (new URL(request.url).pathname === DATA_PATH) {
+  if (DATA_PATHS.has(new URL(request.url).pathname)) {
     event.respondWith(networkFirst(request));
     return;
   }

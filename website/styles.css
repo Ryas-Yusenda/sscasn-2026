@@ -41,6 +41,22 @@ select {
   border-bottom: 1px solid #edf0ee;
 }
 
+.update-banner {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  color: #64766e;
+  background: #f0f5f1;
+  border-bottom: 1px solid #e4ebe6;
+  font-size: 11px;
+}
+
+.update-banner time {
+  color: var(--green);
+  font-weight: 700;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -783,6 +799,13 @@ h2 {
 }
 
 @media (max-width: 720px) {
+  .update-banner {
+    flex-wrap: wrap;
+    gap: 3px 6px;
+    padding: 7px 12px;
+    font-size: 10px;
+  }
+
   .site-header {
     height: 66px;
     padding: 0 6%;

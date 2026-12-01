@@ -12,6 +12,7 @@ const elements = {
   filters: document.querySelector("#filters"),
   agencySummaryTotal: document.querySelector("#agency-summary-total"),
   agencySummaryBody: document.querySelector("#agency-summary-body"),
+  lastUpdated: document.querySelector("#last-updated"),
   dialog: document.querySelector("#detail-dialog"),
   dialogTitle: document.querySelector("#detail-title"),
   dialogAgency: document.querySelector("#detail-description"),
@@ -421,6 +422,35 @@ async function loadFormasi() {
   }
 }
 
+async function loadLastUpdated() {
+  try {
+    const response = await fetch("./last-updated.json");
+    if (!response.ok) {
+      throw new Error(`Permintaan waktu pembaruan gagal (HTTP ${response.status}).`);
+    }
+
+    const data = await response.json();
+    const updatedAt = new Date(data.updated_at);
+    if (!data.updated_at || Number.isNaN(updatedAt.getTime())) {
+      throw new Error("Format waktu pembaruan tidak valid.");
+    }
+
+    elements.lastUpdated.dateTime = data.updated_at;
+    elements.lastUpdated.textContent = new Intl.DateTimeFormat("id-ID", {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      timeZone: "Asia/Jakarta",
+      timeZoneName: "short",
+    }).format(updatedAt);
+  } catch (error) {
+    elements.lastUpdated.textContent = "Tidak tersedia";
+    console.error("Failed to load update time:", error);
+  }
+}
+
 elements.search.addEventListener("input", updateResults);
 elements.agency.addEventListener("change", updateResults);
 elements.sort.addEventListener("change", updateResults);
@@ -433,6 +463,7 @@ elements.dialog.addEventListener("click", (event) => {
 });
 
 loadFormasi();
+loadLastUpdated();
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
