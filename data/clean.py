@@ -6,6 +6,11 @@ from pathlib import Path
 pendidikan = "S-1 INFORMATIKA"
 jenis_formasi = "UMUM"
 
+HIDDEN_FIELD_LABELS = {
+    # "lokasi_formasi": ["papua"],
+    # "nama_jabatan": ["Analis Kebijakan Ahli Pertama"]
+}
+
 data_dir = Path(__file__).parent
 input_file = data_dir / "formasi.json"
 output_file = data_dir / "clean.json"
@@ -16,13 +21,21 @@ with input_file.open(encoding="utf-8") as file:
     formasi_data = json.load(file)
 
 formasi = formasi_data.get("data", [])
-hasil = [
-    item
-    for item in formasi
-    if item.get("jenis_formasi") == jenis_formasi
-    and pendidikan
-    in [nama.strip() for nama in (item.get("nama_pendidikan") or "").split("|")]
-]
+hasil = []
+for item in formasi:
+    if (
+        item.get("jenis_formasi") != jenis_formasi
+        or pendidikan
+        not in [nama.strip() for nama in (item.get("nama_pendidikan") or "").split("|")]
+    ):
+        continue
+
+    is_hidden = any(
+        label.casefold() in str(item.get(field) or "").casefold()
+        for field, labels in HIDDEN_FIELD_LABELS.items()
+        for label in labels
+    )
+    hasil.append({**item, "is_hidden": is_hidden})
 
 for destination in (output_file, website_output_file):
     destination.parent.mkdir(parents=True, exist_ok=True)
