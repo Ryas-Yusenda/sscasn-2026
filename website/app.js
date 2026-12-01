@@ -10,6 +10,8 @@ const elements = {
   agency: document.querySelector("#agency-filter"),
   sort: document.querySelector("#sort-filter"),
   filters: document.querySelector("#filters"),
+  agencySummaryTotal: document.querySelector("#agency-summary-total"),
+  agencySummaryBody: document.querySelector("#agency-summary-body"),
   dialog: document.querySelector("#detail-dialog"),
   dialogTitle: document.querySelector("#detail-title"),
   dialogAgency: document.querySelector("#detail-description"),
@@ -45,6 +47,14 @@ const FIELD_LABELS = {
 
 function formatNumber(value) {
   return new Intl.NumberFormat("id-ID").format(Number(value) || 0);
+}
+
+function formatPercent(value, total) {
+  const percent = total > 0 ? (value / total) * 100 : 0;
+  return new Intl.NumberFormat("id-ID", {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  }).format(percent);
 }
 
 function formatSalary(value) {
@@ -333,6 +343,52 @@ function populateAgencies() {
   }
 }
 
+function populateAgencySummary() {
+  const totals = new Map();
+  for (const item of formasi) {
+    const agency = item.instansi || "Instansi tidak dicantumkan";
+    const total = totals.get(agency) || { formasi: 0, dibuka: 0 };
+    total.formasi += 1;
+    total.dibuka += Number(item.jumlah) || 0;
+    totals.set(agency, total);
+  }
+
+  const totalOpenings = [...totals.values()].reduce((total, value) => total + value.dibuka, 0);
+  elements.agencySummaryTotal.textContent = formatNumber(totalOpenings);
+
+  const rows = [...totals.entries()].sort(([agencyA, valueA], [agencyB, valueB]) =>
+    valueB.dibuka - valueA.dibuka || agencyA.localeCompare(agencyB, "id")
+  );
+  elements.agencySummaryBody.replaceChildren();
+
+  if (rows.length === 0) {
+    const row = document.createElement("tr");
+    const cell = document.createElement("td");
+    cell.colSpan = 3;
+    cell.textContent = "Tidak ada data instansi.";
+    row.append(cell);
+    elements.agencySummaryBody.append(row);
+    return;
+  }
+
+  for (const [agency, value] of rows) {
+    const row = document.createElement("tr");
+    const agencyCell = document.createElement("td");
+    agencyCell.textContent = agency;
+
+    const formasiCell = document.createElement("td");
+    formasiCell.className = "agency-formasi-cell";
+    formasiCell.textContent = formatNumber(value.formasi);
+
+    const openingCell = document.createElement("td");
+    openingCell.className = "agency-opening-cell";
+    openingCell.textContent = `${formatNumber(value.dibuka)} (${formatPercent(value.dibuka, totalOpenings)}%)`;
+
+    row.append(agencyCell, formasiCell, openingCell);
+    elements.agencySummaryBody.append(row);
+  }
+}
+
 async function loadFormasi() {
   try {
     const response = await fetch(DATA_URL);
@@ -346,12 +402,19 @@ async function loadFormasi() {
     }
 
     formasi = data;
+    populateAgencySummary();
     populateAgencies();
     updateResults();
     elements.status.textContent = `${formatNumber(formasi.length)} data siap ditampilkan.`;
   } catch (error) {
     elements.status.textContent = `Gagal memuat data: ${error.message}`;
     elements.status.dataset.error = "true";
+    const row = document.createElement("tr");
+    const cell = document.createElement("td");
+    cell.colSpan = 3;
+    cell.textContent = "Ringkasan instansi tidak dapat dimuat.";
+    row.append(cell);
+    elements.agencySummaryBody.replaceChildren(row);
     elements.resultCount.textContent = "0";
     elements.vacancyCount.textContent = "0";
     elements.empty.hidden = false;
