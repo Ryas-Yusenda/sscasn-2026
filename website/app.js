@@ -33,11 +33,8 @@ const FIELD_LABELS = {
   group_pendidikan: "Kelompok Pendidikan",
   nama_pendidikan: "Pendidikan",
   lokasi_formasi: "Lokasi Formasi",
-  is_disabilitas: "Formasi Disabilitas",
-  usia_min: "Usia Minimum",
-  usia_max: "Usia Maksimum",
-  penghasilan_min: "Penghasilan Minimum",
-  penghasilan_max: "Penghasilan Maksimum",
+  usia_min: "Rentang Usia",
+  penghasilan_min: "Estimasi Gaji",
   is_butuh_str: "Membutuhkan STR",
   mandatory: "Wajib",
   jenis_formasi_id: "ID Jenis Formasi",
@@ -61,6 +58,11 @@ function formatPercent(value, total) {
 function formatSalary(value) {
   if (value == null || value === "") return "Tidak dicantumkan";
   return `Rp${formatNumber(value)}`;
+}
+
+function formatAge(value) {
+  if (value == null || value === "") return "Tidak dicantumkan";
+  return `${formatNumber(value)} tahun`;
 }
 
 function normalize(value) {
@@ -115,27 +117,77 @@ function createValueNode(value) {
 function createObjectDetails(object) {
   const details = document.createElement("dl");
   details.className = "detail-grid";
+  let ageRangeRendered = false;
+  let salaryRangeRendered = false;
 
   for (const [key, value] of Object.entries(object)) {
-    if (key === "id" || key.endsWith("_id")) continue;
+    if (key === "id" || key.endsWith("_id") || key === "is_disabilitas") continue;
+    if (key === "usia_min" || key === "usia_max") {
+      if (ageRangeRendered) continue;
+      ageRangeRendered = true;
+      appendDetailRow(
+        details,
+        "Rentang Usia",
+        `${formatAge(object.usia_min)} – ${formatAge(object.usia_max)}`,
+        true
+      );
+      continue;
+    }
+    if (key === "penghasilan_min" || key === "penghasilan_max") {
+      if (salaryRangeRendered) continue;
+      salaryRangeRendered = true;
+      appendDetailRow(
+        details,
+        "Estimasi Gaji",
+        `${formatSalary(object.penghasilan_min)} – ${formatSalary(object.penghasilan_max)}`,
+        true
+      );
+      continue;
+    }
 
-    const row = document.createElement("div");
-    row.className = "detail-row";
-
-    const label = document.createElement("dt");
-    label.textContent = formatLabel(key);
-    const content = document.createElement("dd");
-    content.append(
-      key === "persyaratan" && Array.isArray(value)
-        ? createRequirementList(value)
-        : createValueNode(value)
-    );
-
-    row.append(label, content);
-    details.append(row);
+    const content = key === "persyaratan" && Array.isArray(value)
+      ? createRequirementList(value)
+      : key === "nama_pendidikan" && typeof value === "string" && /informatika/i.test(value)
+        ? createEducationValue(value)
+        : createValueNode(value);
+    appendDetailRow(details, formatLabel(key), content);
   }
 
   return details;
+}
+
+function createEducationValue(value) {
+  const content = document.createElement("span");
+
+  for (const part of value.split(/(informatika)/gi)) {
+    if (part.toLocaleLowerCase("id-ID") === "informatika") {
+      const highlighted = document.createElement("strong");
+      highlighted.className = "education-highlight";
+      highlighted.textContent = part;
+      content.append(highlighted);
+    } else {
+      content.append(document.createTextNode(part));
+    }
+  }
+
+  return content;
+}
+
+function appendDetailRow(details, labelText, value, highlight = false) {
+  const row = document.createElement("div");
+  row.className = highlight ? "detail-row detail-row-highlight" : "detail-row";
+
+  const label = document.createElement("dt");
+  label.textContent = labelText;
+  const content = document.createElement("dd");
+  if (value instanceof Node) {
+    content.append(value);
+  } else {
+    content.textContent = value;
+  }
+
+  row.append(label, content);
+  details.append(row);
 }
 
 function createRequirementList(requirements) {

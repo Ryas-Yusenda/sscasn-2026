@@ -657,6 +657,16 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.detail-row-highlight dt,
+.detail-row-highlight dd {
+  font-weight: 700;
+}
+
+.education-highlight {
+  color: #2f6d4b;
+  font-weight: 700;
+}
+
 .detail-empty {
   color: #9aa8a2;
   font-style: italic;
