@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data files (the deployable filtered dataset is website/clean.json)
+data/formasi.json
+data/clean.json
+
+# Local credentials and Cloudflare tooling
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Operating system and local tooling
+.DS_Store
+Thumbs.db
+.playwright-mcp/
