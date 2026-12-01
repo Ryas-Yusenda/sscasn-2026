@@ -72,6 +72,12 @@ function normalize(value) {
   return String(value ?? '').toLocaleLowerCase('id-ID');
 }
 
+function countEducationOptions(item) {
+  return String(item.nama_pendidikan ?? '')
+    .split('|')
+    .filter((education) => education.trim()).length;
+}
+
 function formatLabel(key) {
   return (
     FIELD_LABELS[key] ||
@@ -381,6 +387,12 @@ function updateResults() {
 
   const sortBy = elements.sort.value;
   matches.sort((a, b) => {
+    if (sortBy === 'education') {
+      return (
+        countEducationOptions(a) - countEducationOptions(b) ||
+        String(a.nama_jabatan || '').localeCompare(String(b.nama_jabatan || ''), 'id')
+      );
+    }
     if (sortBy === 'vacancies') return (Number(b.jumlah) || 0) - (Number(a.jumlah) || 0);
     if (sortBy === 'salary') return (Number(b.penghasilan_max) || 0) - (Number(a.penghasilan_max) || 0);
     return String(a.nama_jabatan || '').localeCompare(String(b.nama_jabatan || ''), 'id');
