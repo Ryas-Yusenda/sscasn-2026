@@ -12,6 +12,8 @@ const elements = {
   filters: document.querySelector('#filters'),
   agencySummaryTotal: document.querySelector('#agency-summary-total'),
   agencySummaryBody: document.querySelector('#agency-summary-body'),
+  jabatanSummaryTotal: document.querySelector('#jabatan-summary-total'),
+  jabatanSummaryBody: document.querySelector('#jabatan-summary-body'),
   lastUpdated: document.querySelector('#last-updated'),
   dialog: document.querySelector('#detail-dialog'),
   dialogTitle: document.querySelector('#detail-title'),
@@ -441,7 +443,7 @@ function populateAgencySummary() {
   for (const [agency, value] of rows) {
     const row = document.createElement('tr');
     const agencyCell = document.createElement('td');
-    agencyCell.textContent = agency;
+    agencyCell.textContent = agency.toLocaleUpperCase('id-ID');
 
     const formasiCell = document.createElement('td');
     formasiCell.className = 'agency-formasi-cell';
@@ -453,6 +455,46 @@ function populateAgencySummary() {
 
     row.append(agencyCell, formasiCell, openingCell);
     elements.agencySummaryBody.append(row);
+  }
+}
+
+function populateJabatanSummary() {
+  const totals = new Map();
+  for (const item of formasi) {
+    const jabatan = item.nama_jabatan || 'Jabatan tidak dicantumkan';
+    totals.set(jabatan, (totals.get(jabatan) || 0) + (Number(item.jumlah) || 0));
+  }
+
+  const totalOpenings = [...totals.values()].reduce((total, value) => total + value, 0);
+  elements.jabatanSummaryTotal.textContent = formatNumber(totalOpenings);
+
+  const rows = [...totals.entries()].sort(
+    ([jabatanA, totalA], [jabatanB, totalB]) =>
+      totalB - totalA || jabatanA.localeCompare(jabatanB, 'id'),
+  );
+  elements.jabatanSummaryBody.replaceChildren();
+
+  if (rows.length === 0) {
+    const row = document.createElement('tr');
+    const cell = document.createElement('td');
+    cell.colSpan = 2;
+    cell.textContent = 'Tidak ada data jabatan.';
+    row.append(cell);
+    elements.jabatanSummaryBody.append(row);
+    return;
+  }
+
+  for (const [jabatan, total] of rows) {
+    const row = document.createElement('tr');
+    const jabatanCell = document.createElement('td');
+    jabatanCell.textContent = jabatan.toLocaleUpperCase('id-ID');
+
+    const openingCell = document.createElement('td');
+    openingCell.className = 'agency-opening-cell';
+    openingCell.textContent = formatNumber(total);
+
+    row.append(jabatanCell, openingCell);
+    elements.jabatanSummaryBody.append(row);
   }
 }
 
@@ -470,10 +512,11 @@ async function loadFormasi() {
 
     formasi = data;
     populateAgencySummary();
+    populateJabatanSummary();
     populateAgencies();
     updateResults();
     const visibleCount = formasi.filter((item) => !isHiddenByConfig(item)).length;
-    elements.status.textContent = `Total ${formatNumber(formasi.length)} / ${formatNumber(visibleCount)} ditampilkan.`;
+    elements.status.textContent = `Total ${formatNumber(formasi.length)} / ${formatNumber(visibleCount)} Ditampilkan.`;
   } catch (error) {
     elements.status.textContent = `Gagal memuat data: ${error.message}`;
     elements.status.dataset.error = 'true';
