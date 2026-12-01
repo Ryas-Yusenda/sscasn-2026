@@ -50,7 +50,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "0af464b1-1a78-4f79-bde4-25d8727d71cc",
@@ -103,7 +106,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "0b94ead3-a69f-4a2b-9c66-e5d57da4de69",
@@ -156,7 +162,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "12d9a85f-7da7-4fa2-8a47-e7aafcdc142a",
@@ -209,7 +218,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "17c53f1e-2f6a-4632-b480-d31699745f30",
@@ -262,7 +274,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "18e68357-10ca-4100-8007-28ae0325468a",
@@ -315,7 +330,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "19ebf852-e951-4e06-afaa-fc8c0371c01b",
@@ -368,7 +386,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "1b1976d2-f234-4e05-a936-cdc59a1c4678",
@@ -421,7 +442,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "235a6bcd-a2bf-466a-bfac-9855d03efe24",
@@ -476,7 +500,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -532,7 +557,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -639,7 +665,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "289a5c51-4b3a-475c-8c30-090a029535e2",
@@ -692,7 +721,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "2bb07f66-7fac-43a6-a775-94519f9d1545",
@@ -745,7 +777,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "2d12de18-5a12-4fa6-8ca1-034e20ed1e7e",
@@ -851,7 +886,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "2f2a0e71-5f49-4ba5-aa6b-5c527cf249f8",
@@ -904,7 +942,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "340a6dc8-7fbf-4397-b9cb-f08e1263cdc9",
@@ -959,7 +1000,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -1013,7 +1055,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "43aa1007-6ab5-41a9-a0ad-6f87ac3a6b1c",
@@ -1066,7 +1111,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "4b18be49-e173-4e48-9da5-a81c9e7ad8ee",
@@ -1119,7 +1167,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "4fef12d9-fdd3-4096-8605-1bbed1bc8575",
@@ -1172,7 +1223,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "5b034c39-3e58-4ff1-bb6f-7ea528c6067e",
@@ -1227,7 +1281,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -1281,7 +1336,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "5d4c4cbf-d175-4cd1-b107-c4bf3378d293",
@@ -1334,7 +1392,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "5e254dcd-a278-4624-a3e1-6f73e6f773b5",
@@ -1387,7 +1448,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "5ebff021-926e-476c-aac2-1768b5e7478a",
@@ -1440,7 +1504,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "60854347-16cb-424f-bdda-e25fa9771ffc",
@@ -1493,7 +1560,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "6459bff5-c7ab-412b-babc-83a477529623",
@@ -1546,7 +1616,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "6638126f-05c6-4121-a0d4-cdf5a700c379",
@@ -1599,7 +1672,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "6b625560-6037-4cd8-95e9-36c03eb18c8a",
@@ -1654,7 +1730,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -1708,7 +1785,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "7069da4b-a040-451f-b470-38e2920cb767",
@@ -1761,7 +1841,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "73d69583-f726-4071-99f1-0e36165bad96",
@@ -1814,7 +1897,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "79f4c568-2e97-44c3-8c27-23fac005d4c5",
@@ -1869,7 +1955,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -1923,7 +2010,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "7ec5d156-a8d0-46e0-afaf-ce1267492805",
@@ -1976,7 +2066,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "84554cb2-a0f0-4c60-a021-f5c95d2fbf25",
@@ -2029,7 +2122,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "86966abe-e24a-4eb7-8538-8529b4e4665c",
@@ -2082,7 +2178,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "87520408-e02e-4064-b09a-30d8a9a0d7a1",
@@ -2188,7 +2287,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "9102fd31-07e9-4683-8a08-bab9abd60865",
@@ -2243,7 +2345,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -2297,7 +2400,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "92c2667f-2568-4c3a-a561-8942c33a589e",
@@ -2350,7 +2456,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "94106f42-b5fb-4ef3-b79f-b23e7560e9c6",
@@ -2403,7 +2512,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "95016a92-ad6b-4576-b833-3d2b1d90156a",
@@ -2456,7 +2568,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "9515de3c-f7c1-4e2f-9b2a-ee044dce9d11",
@@ -2509,7 +2624,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "98ffe3d4-daff-4974-9a62-f4911242c7d0",
@@ -2562,7 +2680,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "a0ddd8a3-6907-4126-a544-9d105ea57c71",
@@ -2615,7 +2736,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "a3e15bdd-a6d4-41bc-9521-ec677fd9e852",
@@ -2721,7 +2845,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "a4ee6cbe-b0d7-4d56-a18b-deddfdb69a76",
@@ -2774,7 +2901,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "a50ca3ab-3642-43f3-8e68-e4f85d5ba471",
@@ -2827,7 +2957,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "b308a2b1-b3a4-433c-9b58-20ebba7aa1a0",
@@ -2882,7 +3015,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -2938,7 +3072,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -2992,7 +3127,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "bcb3a6e9-859d-47b4-8457-b72d748c4292",
@@ -3045,7 +3183,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "c0fe0e4f-c840-41d3-bfe7-8268cba818b9",
@@ -3098,7 +3239,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "c364c4d5-524c-4392-b1ed-0f549f10220d",
@@ -3151,7 +3295,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "c6aa1b15-7f9d-42eb-b91e-99be191d4b90",
@@ -3204,7 +3351,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "cb1a6891-b1eb-4853-bff5-e277171851d5",
@@ -3257,7 +3407,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "d1816a28-c99f-4fa1-b088-c86bb6b68ad6",
@@ -3310,7 +3463,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "d2c54098-c6ab-4037-bd94-ace21ea9fef4",
@@ -3365,7 +3521,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -3525,7 +3682,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "dcc63d4f-b2a8-40bc-a914-8829ee358d74",
@@ -3578,7 +3738,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "dfde0d51-6a8d-44cf-a668-9be4e34c7ec4",
@@ -3631,7 +3794,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e2795186-bb06-445a-9704-fe48d1924e10",
@@ -3684,7 +3850,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e3eb426d-e286-4de2-9d69-495c818719b7",
@@ -3737,7 +3906,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e40e3bf0-e80d-4578-8c3b-224c67941cd1",
@@ -3790,7 +3962,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e441f227-ca02-4a49-ad2a-272fb95b6968",
@@ -3843,7 +4018,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e9b88398-df45-4fd8-b876-36541887d593",
@@ -3896,7 +4074,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "ead37cee-8f94-4afd-8eda-46cd24a58ff8",
@@ -3949,7 +4130,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "eb007c98-a99b-4f4a-a3ed-a9d3af99e2bf",
@@ -4002,7 +4186,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "ee5da709-383f-4995-a4b6-9a67a575856b",
@@ -4055,7 +4242,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "f0e8428c-855a-4ae7-a7e2-cc7cd9ac0f34",
@@ -4161,7 +4351,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "f3ff4e06-3610-402e-80e8-759377e9e8f2",
@@ -4214,7 +4407,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "fb95d35d-5c28-4cd2-8eea-b32a01baae49",
@@ -4267,7 +4463,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "fe946626-bae0-41c3-ac80-057fa50bdf30",
@@ -4320,7 +4519,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "ff2af1f6-7365-4e25-815e-c726f38b0822",
@@ -4375,7 +4577,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -4431,7 +4634,8 @@
         ],
         "is_hidden": true,
         "is_hidden_reason": [
-            "lokasi_formasi: papua"
+            "lokasi_formasi: papua",
+            "nama_pendidikan: S-1 ILMU HUKUM"
         ]
     },
     {
@@ -17439,7 +17643,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "461be4dc-f781-4601-9b5d-6a2d07370801",
@@ -17571,7 +17778,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "5d2a18b0-fe10-472a-9c7c-58fe62c8e2a2",
@@ -17659,7 +17869,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "81607116-f716-48bc-bd83-7b996e8cf329",
@@ -17791,7 +18004,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "8876e501-b1d0-4e17-9b7e-f8c38873af97",
@@ -17967,7 +18183,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e001e7c5-05b5-46fc-b43b-109c726b26f7",
@@ -18011,7 +18230,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "e4737daa-1d1d-4675-99bc-45b524ceaf28",
@@ -18055,7 +18277,10 @@
                 "lokasi_formasi_id": null
             }
         ],
-        "is_hidden": false
+        "is_hidden": true,
+        "is_hidden_reason": [
+            "nama_pendidikan: S-1 ILMU HUKUM"
+        ]
     },
     {
         "id": "eedef0d4-ca7b-4692-93cf-356d833c672b",
