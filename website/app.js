@@ -167,7 +167,7 @@ function createObjectDetails(object) {
         : key === 'nama_pendidikan' && typeof value === 'string' && /S-1\s+INFORMATIKA/i.test(value)
           ? createEducationValue(value)
           : createValueNode(value);
-    appendDetailRow(details, formatLabel(key), content);
+    appendDetailRow(details, formatLabel(key), content, key === 'instansi' || key === 'nama_jabatan');
   }
 
   return details;
@@ -271,6 +271,7 @@ function openDetails(item) {
   elements.dialogTitle.textContent = item.nama_jabatan || 'Detail formasi';
   elements.dialogAgency.textContent = item.instansi || 'Instansi tidak dicantumkan';
   elements.dialogContent.replaceChildren(createObjectDetails(item));
+  elements.dialogContent.scrollTop = 0;
   elements.dialog.showModal();
 }
 
