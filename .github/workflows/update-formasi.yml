@@ -2,7 +2,7 @@ name: Update formasi
 
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 permissions:
