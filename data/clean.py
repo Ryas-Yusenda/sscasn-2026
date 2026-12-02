@@ -14,6 +14,7 @@ HIDDEN_FIELD_LABELS = {
     ],
     "lokasi_formasi": [
         r"papua",
+        r"Badan Intelijen Negara \|",
         r"Badan Gizi Nasional \| KPPG Kelas I (?!Sumatera Utara\b)[^|]+ \|",
         r"Kementerian Kehutanan \| (?!.*\bSumatera Utara\b).*Tata Usaha",
     ],

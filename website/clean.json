@@ -4720,7 +4720,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: BADAN INTELIJEN NEGARA |"
+            ]
         },
         {
             "id": "0b934b14-eb9a-4117-9332-dc25dae5ffba",
@@ -4809,7 +4812,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: BADAN INTELIJEN NEGARA |"
+            ]
         },
         {
             "id": "15454826-e584-486e-ad9d-c22d242d8c23",
@@ -4898,7 +4904,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: BADAN INTELIJEN NEGARA |"
+            ]
         },
         {
             "id": "705efcac-c046-4362-bc25-1be47027332b",
@@ -4987,7 +4996,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: BADAN INTELIJEN NEGARA |"
+            ]
         },
         {
             "id": "72c0ed09-1392-4b89-bd2e-a0b250cd38b7",
@@ -5076,7 +5088,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: BADAN INTELIJEN NEGARA |"
+            ]
         },
         {
             "id": "4e0af064-81bf-4712-90f6-16e3887875be",
