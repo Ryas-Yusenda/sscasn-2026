@@ -1,4 +1,4 @@
-const CACHE_NAME = 'formasi-informatika-v18';
+const CACHE_NAME = 'formasi-informatika-v19';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const APP_ASSETS = [
   './clean.json',
   './last-updated.json',
 ];
+const APP_SHELL_URL = new URL('./index.html', self.location.href);
 const DATA_PATHS = new Set([
   new URL('./clean.json', self.location.href).pathname,
   new URL('./last-updated.json', self.location.href).pathname,
@@ -37,12 +38,30 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).catch(() => caches.match('./index.html')));
+    event.respondWith(
+      fetch(request).then(
+        (response) => (response.ok ? response : getOfflineAppShell()),
+        () => getOfflineAppShell(),
+      ),
+    );
     return;
   }
 
   event.respondWith(caches.match(request).then((cached) => cached || fetch(request)));
 });
+
+async function getOfflineAppShell() {
+  const cached = await caches.match(APP_SHELL_URL);
+  if (cached) return cached;
+
+  return new Response(
+    'Aplikasi belum tersimpan untuk akses offline. Sambungkan ke internet lalu buka ulang situs.',
+    {
+      status: 503,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    },
+  );
+}
 
 async function networkFirst(request) {
   try {
