@@ -457,15 +457,19 @@ function populateAgencySummary(displayedFormasi) {
   if (rows.length === 0) {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 3;
+    cell.colSpan = 4;
     cell.textContent = 'Tidak ada data instansi.';
     row.append(cell);
     elements.agencySummaryBody.append(row);
     return;
   }
 
-  for (const [agency, value] of rows) {
+  for (const [index, [agency, value]] of rows.entries()) {
     const row = document.createElement('tr');
+    const numberCell = document.createElement('td');
+    numberCell.className = 'number-column';
+    numberCell.textContent = formatNumber(index + 1);
+
     const agencyCell = document.createElement('td');
     agencyCell.textContent = agency.toLocaleUpperCase('id-ID');
 
@@ -477,7 +481,7 @@ function populateAgencySummary(displayedFormasi) {
     openingCell.className = 'agency-opening-cell';
     openingCell.textContent = `${formatNumber(value.dibuka)} (${formatPercent(value.dibuka, totalOpenings)}%)`;
 
-    row.append(agencyCell, formasiCell, openingCell);
+    row.append(numberCell, agencyCell, formasiCell, openingCell);
     elements.agencySummaryBody.append(row);
   }
 }
@@ -500,15 +504,19 @@ function populateJabatanSummary(displayedFormasi) {
   if (rows.length === 0) {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 2;
+    cell.colSpan = 3;
     cell.textContent = 'Tidak ada data jabatan.';
     row.append(cell);
     elements.jabatanSummaryBody.append(row);
     return;
   }
 
-  for (const [jabatan, total] of rows) {
+  for (const [index, [jabatan, total]] of rows.entries()) {
     const row = document.createElement('tr');
+    const numberCell = document.createElement('td');
+    numberCell.className = 'number-column';
+    numberCell.textContent = formatNumber(index + 1);
+
     const jabatanCell = document.createElement('td');
     jabatanCell.textContent = jabatan.toLocaleUpperCase('id-ID');
 
@@ -516,7 +524,7 @@ function populateJabatanSummary(displayedFormasi) {
     openingCell.className = 'agency-opening-cell';
     openingCell.textContent = formatNumber(total);
 
-    row.append(jabatanCell, openingCell);
+    row.append(numberCell, jabatanCell, openingCell);
     elements.jabatanSummaryBody.append(row);
   }
 }
@@ -549,7 +557,7 @@ async function loadFormasi() {
     elements.status.dataset.error = 'true';
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 3;
+    cell.colSpan = 4;
     cell.textContent = 'Ringkasan instansi tidak dapat dimuat.';
     row.append(cell);
     elements.agencySummaryBody.replaceChildren(row);

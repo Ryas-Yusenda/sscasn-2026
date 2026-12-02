@@ -257,14 +257,19 @@ h1 span {
   text-transform: uppercase;
 }
 
-.agency-table th:nth-child(2),
-.agency-table td:nth-child(2) {
+.agency-table .number-column {
+  width: 48px;
+  text-align: center;
+}
+
+.agency-table .numeric-column,
+.agency-table td.agency-formasi-cell {
   width: 140px;
   text-align: right;
 }
 
-.agency-table th:last-child,
-.agency-table td:last-child {
+.agency-table .opening-column,
+.agency-table td.agency-opening-cell {
   width: 245px;
   text-align: right;
 }
@@ -1053,8 +1058,8 @@ h2 {
     min-width: 175px;
   }
 
-  .agency-table th:nth-child(2),
-  .agency-table td:nth-child(2) {
+  .agency-table .numeric-column,
+  .agency-table td.agency-formasi-cell {
     width: auto;
     min-width: 105px;
   }
