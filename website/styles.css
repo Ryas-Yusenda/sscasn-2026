@@ -302,6 +302,42 @@ h1 span {
   white-space: nowrap;
 }
 
+.agency-pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.agency-pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 4px 9px;
+  color: var(--green);
+  background: var(--green-light);
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 10px;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+button.agency-pill {
+  cursor: pointer;
+}
+
+button.agency-pill:hover,
+button.agency-pill:focus-visible {
+  background: #d7e9df;
+}
+
+button.agency-pill:focus-visible {
+  outline: 2px solid #76967f;
+  outline-offset: 2px;
+}
+
 .results {
   padding: 44px 0 88px;
   border-top: 1px solid var(--line);
