@@ -413,6 +413,7 @@ function updateResults() {
   elements.vacancyCount.textContent = formatNumber(
     matches.reduce((total, item) => total + (Number(item.jumlah) || 0), 0),
   );
+  elements.status.textContent = `${formatNumber(matches.length)} formasi ditemukan.`;
   elements.empty.hidden = matches.length > 0;
 }
 
@@ -551,7 +552,6 @@ function refreshDisplayedFormasi() {
   populateAgencySummary(displayedFormasi);
   populateJabatanSummary(displayedFormasi);
   updateResults();
-  elements.status.textContent = `${formatNumber(displayedFormasi.length)} data siap ditampilkan.`;
 }
 
 async function loadFormasi() {
