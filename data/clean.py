@@ -22,6 +22,9 @@ HIDDEN_FIELD_LABELS = {
     "nama_pendidikan": [
         r"S-1 ILMU KESEJAHTERAAN SOSIAL",
       ],
+    "nama_jabatan": [
+        r"Penata Perizinan Ahli Pertama",
+    ],
 }
 
 data_dir = Path(__file__).parent

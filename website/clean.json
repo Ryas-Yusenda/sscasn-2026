@@ -17983,7 +17983,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "2f19eb5d-7e65-495c-8b9c-abe7ecc850e8",
@@ -18071,7 +18074,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "461be4dc-f781-4601-9b5d-6a2d07370801",
@@ -18203,7 +18209,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "5d2a18b0-fe10-472a-9c7c-58fe62c8e2a2",
@@ -18291,7 +18300,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "81607116-f716-48bc-bd83-7b996e8cf329",
@@ -18423,7 +18435,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "8876e501-b1d0-4e17-9b7e-f8c38873af97",
@@ -18599,7 +18614,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "e001e7c5-05b5-46fc-b43b-109c726b26f7",
@@ -18643,7 +18661,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "e4737daa-1d1d-4675-99bc-45b524ceaf28",
@@ -18687,7 +18708,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: Penata Perizinan Ahli Pertama"
+            ]
         },
         {
             "id": "eedef0d4-ca7b-4692-93cf-356d833c672b",

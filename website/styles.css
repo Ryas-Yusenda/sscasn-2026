@@ -626,6 +626,10 @@ h2 {
   line-height: 1.45;
 }
 
+.card-topline > h3 {
+  text-transform: uppercase;
+}
+
 .vacancy-badge {
   flex: 0 0 auto;
   padding: 6px 9px;
