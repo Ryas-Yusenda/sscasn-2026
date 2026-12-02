@@ -4,8 +4,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-PENDIDIKAN = "S-1 INFORMATIKA"
 JENIS_FORMASI = "UMUM"
+GROUP_PENDIDIKAN = "S-1/Sarjana"
+PENDIDIKAN = "S-1 INFORMATIKA"
 
 HIDDEN_FIELD_LABELS = {
     "persyaratan": [
@@ -44,6 +45,8 @@ all_agencies = sorted(
 for item in formasi:
     if (
         item.get("jenis_formasi") != JENIS_FORMASI
+        or GROUP_PENDIDIKAN
+        not in [nama.strip() for nama in (item.get("group_pendidikan") or "").split("|")]
         or PENDIDIKAN
         not in [nama.strip() for nama in (item.get("nama_pendidikan") or "").split("|")]
     ):
