@@ -1,4 +1,4 @@
-const CACHE_NAME = 'formasi-informatika-v20';
+const CACHE_NAME = 'formasi-informatika-v21';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -38,25 +38,23 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (request.mode === 'navigate') {
-    event.respondWith(networkFirstNavigation(request));
+    event.respondWith(cacheFirstNavigation(request));
     return;
   }
 
   event.respondWith(caches.match(request).then((cached) => cached || fetch(request)));
 });
 
-async function networkFirstNavigation(request) {
+async function cacheFirstNavigation(request) {
   const cached = await caches.match(APP_SHELL_URL);
-  if (!self.navigator.onLine && cached) return cached;
+  if (cached) return cached;
 
   try {
     const response = await fetch(request);
     if (response.ok) return response;
-  } catch {
-    if (!cached) return getOfflineAppShell();
-  }
+  } catch {}
 
-  return cached || getOfflineAppShell();
+  return getOfflineAppShell();
 }
 
 async function getOfflineAppShell() {
