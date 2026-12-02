@@ -24,6 +24,7 @@ HIDDEN_FIELD_LABELS = {
       ],
     "nama_jabatan": [
         r"Penata Perizinan Ahli Pertama",
+        r"PENELAAH TEKNIS KEBIJAKAN",
     ],
 }
 
