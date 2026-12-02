@@ -24,6 +24,7 @@ const elements = {
 };
 
 let formasi = [];
+let allAgencies = [];
 
 const FIELD_LABELS = {
   event_id: 'ID Seleksi',
@@ -392,6 +393,7 @@ function updateResults() {
 
     return (!query || searchable.includes(query)) && (!agency || item.instansi === agency);
   });
+  populateAgencySummary(displayedFormasi);
 
   const sortBy = elements.sort.value;
   matches.sort((a, b) => {
@@ -436,8 +438,22 @@ function populateAgencies(displayedFormasi) {
 }
 
 function populateAgencySummary(displayedFormasi) {
-  const totals = new Map();
+  const query = normalize(elements.search.value.trim());
+  const selectedAgency = elements.agency.value;
+  const totals = new Map(
+    allAgencies
+      .slice()
+      .sort((a, b) => a.localeCompare(b, 'id'))
+      .map((agency) => [agency, { formasi: 0, dibuka: 0 }]),
+  );
+
   for (const item of displayedFormasi) {
+    const searchable = [item.nama_jabatan, item.instansi, item.lokasi_formasi, item.jobdesc]
+      .map(normalize)
+      .join(' ');
+    if (query && !searchable.includes(query)) continue;
+    if (selectedAgency && item.instansi !== selectedAgency) continue;
+
     const agency = item.instansi || 'Instansi tidak dicantumkan';
     const total = totals.get(agency) || { formasi: 0, dibuka: 0 };
     total.formasi += 1;
@@ -546,11 +562,15 @@ async function loadFormasi() {
     }
 
     const data = await response.json();
-    if (!Array.isArray(data)) {
-      throw new Error('Format clean.json tidak sesuai: data harus berupa array.');
+    if (Array.isArray(data)) {
+      formasi = data;
+      allAgencies = [...new Set(data.map((item) => item.instansi).filter(Boolean))];
+    } else if (data && Array.isArray(data.formasi) && Array.isArray(data.all_agencies)) {
+      formasi = data.formasi;
+      allAgencies = data.all_agencies;
+    } else {
+      throw new Error('Format clean.json tidak sesuai.');
     }
-
-    formasi = data;
     refreshDisplayedFormasi();
   } catch (error) {
     elements.status.textContent = `Gagal memuat data: ${error.message}`;

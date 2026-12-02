@@ -32,6 +32,15 @@ with input_file.open(encoding="utf-8") as file:
 
 formasi = formasi_data.get("data", [])
 hasil = []
+all_agencies = sorted(
+    {
+        str(item.get("instansi")).strip()
+        for item in formasi
+        if str(item.get("instansi") or "").strip()
+    },
+    key=str.casefold,
+)
+
 for item in formasi:
     if (
         item.get("jenis_formasi") != JENIS_FORMASI
@@ -53,10 +62,15 @@ for item in formasi:
         hasil_item["is_hidden_reason"] = hidden_reasons
     hasil.append(hasil_item)
 
+clean_result = {
+    "formasi": hasil,
+    "all_agencies": all_agencies,
+}
+
 for destination in (output_file, website_output_file):
     destination.parent.mkdir(parents=True, exist_ok=True)
     with destination.open("w", encoding="utf-8") as file:
-        json.dump(hasil, file, ensure_ascii=False, indent=4)
+        json.dump(clean_result, file, ensure_ascii=False, indent=4)
 
 last_updated = {
     "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
