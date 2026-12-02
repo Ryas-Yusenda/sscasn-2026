@@ -1,4 +1,5 @@
-const CACHE_NAME = 'formasi-informatika-v21';
+const CACHE_NAME = 'formasi-informatika-1';
+
 const APP_ASSETS = [
   './',
   './index.html',
@@ -9,94 +10,121 @@ const APP_ASSETS = [
   './clean.json',
   './last-updated.json',
 ];
-const APP_SHELL_URL = new URL('./index.html', self.location.href);
-const DATA_PATHS = new Set([
-  new URL('./clean.json', self.location.href).pathname,
-  new URL('./last-updated.json', self.location.href).pathname,
-]);
 
+// Install event
 self.addEventListener('install', (event) => {
-  event.waitUntil(cacheAppAssets().then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await cache.addAll(APP_ASSETS);
+    }),
+  );
+
+  self.skipWaiting();
 });
 
+// Activate event
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
-      .then(() => self.clients.claim()),
+    caches.keys().then((cacheNames) => {
+      return Promise.all(
+        cacheNames
+          .filter((cacheName) => cacheName !== CACHE_NAME)
+          .map((cacheName) => caches.delete(cacheName)),
+      );
+    }),
   );
+
+  self.clients.claim();
 });
 
+// Fetch event
 self.addEventListener('fetch', (event) => {
   const request = event.request;
-  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
 
-  if (DATA_PATHS.has(new URL(request.url).pathname)) {
+  // Only handle GET requests
+  if (request.method !== 'GET') return;
+
+  const url = new URL(request.url);
+
+  // Ignore cross-origin requests
+  if (url.origin !== self.location.origin) return;
+
+  // Network First for JSON data
+  if (url.pathname.endsWith('.json')) {
     event.respondWith(networkFirst(request));
     return;
   }
 
-  if (request.mode === 'navigate') {
-    event.respondWith(cacheFirstNavigation(request));
-    return;
-  }
-
-  event.respondWith(caches.match(request).then((cached) => cached || fetch(request)));
+  // Cache First for static assets
+  event.respondWith(cacheFirst(request));
 });
 
-async function cacheFirstNavigation(request) {
-  const cached = await caches.match(APP_SHELL_URL);
-  if (cached) return cached;
+// Cache First strategy
+async function cacheFirst(request) {
+  const cachedResponse = await caches.match(request);
+
+  if (cachedResponse) {
+    return cachedResponse;
+  }
 
   try {
-    const response = await fetch(request);
-    if (response.ok) return response;
-  } catch {}
+    const networkResponse = await fetch(request);
 
-  return getOfflineAppShell();
-}
-
-async function getOfflineAppShell() {
-  const cached = await caches.match(APP_SHELL_URL);
-  if (cached) return cached;
-
-  return new Response(
-    'Aplikasi belum tersimpan untuk akses offline. Sambungkan ke internet lalu buka ulang situs.',
-    {
-      status: 503,
-      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-    },
-  );
-}
-
-async function networkFirst(request) {
-  try {
-    const response = await fetch(request);
-    if (response.ok) {
+    if (networkResponse.ok) {
       const cache = await caches.open(CACHE_NAME);
-      await cache.put(request, response.clone());
+      await cache.put(request, networkResponse.clone());
     }
-    return response;
+
+    return networkResponse;
   } catch (error) {
-    const cached = await caches.match(request);
-    if (cached) return cached;
-    throw error;
+    // Return offline page if navigation fails
+    if (request.mode === 'navigate') {
+      const offlinePage = await caches.match('./index.html');
+
+      if (offlinePage) {
+        return offlinePage;
+      }
+    }
+
+    return new Response('You are offline.', {
+      status: 503,
+      statusText: 'Service Unavailable',
+      headers: {
+        'Content-Type': 'text/plain',
+      },
+    });
   }
 }
 
-async function cacheAppAssets() {
-  const cache = await caches.open(CACHE_NAME);
-  for (const asset of APP_ASSETS) {
-    const url = new URL(asset, self.location.href);
-    const freshUrl = new URL(url);
-    freshUrl.searchParams.set('precache', CACHE_NAME);
+// Network First strategy
+async function networkFirst(request) {
+  try {
+    const networkResponse = await fetch(request);
 
-    const response = await fetch(freshUrl);
-    if (!response.ok) {
-      throw new Error(`Failed to cache app asset: ${asset} (${response.status})`);
+    if (networkResponse.ok) {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, networkResponse.clone());
     }
 
-    await cache.put(url, response);
+    return networkResponse;
+  } catch (error) {
+    const cachedResponse = await caches.match(request);
+
+    if (cachedResponse) {
+      return cachedResponse;
+    }
+
+    return new Response(
+      JSON.stringify({
+        error: 'Offline',
+        message: 'Data is not available offline.',
+      }),
+      {
+        status: 503,
+        headers: {
+          'Content-Type': 'application/json',
+        },
+      },
+    );
   }
 }

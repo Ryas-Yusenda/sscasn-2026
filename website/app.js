@@ -422,8 +422,8 @@ function getDisplayedFormasi() {
 
 function populateAgencies(displayedFormasi) {
   const selectedAgency = elements.agency.value;
-  const agencies = [...new Set(displayedFormasi.map((item) => item.instansi).filter(Boolean))].sort(
-    (a, b) => a.localeCompare(b, 'id'),
+  const agencies = [...new Set(displayedFormasi.map((item) => item.instansi).filter(Boolean))].sort((a, b) =>
+    a.localeCompare(b, 'id'),
   );
   elements.agency.replaceChildren(new Option('Semua instansi', ''));
 
@@ -632,9 +632,12 @@ loadFormasi();
 loadLastUpdated();
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./service-worker.js').catch((error) => {
-      console.error('Service worker registration failed:', error);
-    });
+  window.addEventListener('load', async () => {
+    try {
+      const registration = await navigator.serviceWorker.register('./service-worker.js');
+      console.log('Service Worker registered:', registration.scope);
+    } catch (error) {
+      console.error('Service Worker registration failed:', error);
+    }
   });
 }
