@@ -507,28 +507,32 @@ function populateJabatanSummary(displayedFormasi) {
   const totals = new Map();
   for (const item of displayedFormasi) {
     const jabatan = item.nama_jabatan || 'Jabatan tidak dicantumkan';
-    totals.set(jabatan, (totals.get(jabatan) || 0) + (Number(item.jumlah) || 0));
+    const total = totals.get(jabatan) || { formasi: 0, kebutuhan: 0 };
+    total.formasi += 1;
+    total.kebutuhan += Number(item.jumlah) || 0;
+    totals.set(jabatan, total);
   }
 
-  const totalOpenings = [...totals.values()].reduce((total, value) => total + value, 0);
+  const totalOpenings = [...totals.values()].reduce((total, value) => total + value.kebutuhan, 0);
   elements.jabatanSummaryTotal.textContent = formatNumber(totalOpenings);
 
   const rows = [...totals.entries()].sort(
-    ([jabatanA, totalA], [jabatanB, totalB]) => totalB - totalA || jabatanA.localeCompare(jabatanB, 'id'),
+    ([jabatanA, valueA], [jabatanB, valueB]) =>
+      valueB.kebutuhan - valueA.kebutuhan || jabatanA.localeCompare(jabatanB, 'id'),
   );
   elements.jabatanSummaryBody.replaceChildren();
 
   if (rows.length === 0) {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 3;
+    cell.colSpan = 4;
     cell.textContent = 'Tidak ada data jabatan.';
     row.append(cell);
     elements.jabatanSummaryBody.append(row);
     return;
   }
 
-  for (const [index, [jabatan, total]] of rows.entries()) {
+  for (const [index, [jabatan, value]] of rows.entries()) {
     const row = document.createElement('tr');
     const numberCell = document.createElement('td');
     numberCell.className = 'number-column';
@@ -537,11 +541,15 @@ function populateJabatanSummary(displayedFormasi) {
     const jabatanCell = document.createElement('td');
     jabatanCell.textContent = jabatan.toLocaleUpperCase('id-ID');
 
+    const formasiCell = document.createElement('td');
+    formasiCell.className = 'agency-formasi-cell';
+    formasiCell.textContent = formatNumber(value.formasi);
+
     const openingCell = document.createElement('td');
     openingCell.className = 'agency-opening-cell';
-    openingCell.textContent = formatNumber(total);
+    openingCell.textContent = formatNumber(value.kebutuhan);
 
-    row.append(numberCell, jabatanCell, openingCell);
+    row.append(numberCell, jabatanCell, formasiCell, openingCell);
     elements.jabatanSummaryBody.append(row);
   }
 }
