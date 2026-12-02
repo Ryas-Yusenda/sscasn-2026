@@ -7,6 +7,7 @@ from pathlib import Path
 JENIS_FORMASI = "UMUM"
 GROUP_PENDIDIKAN = "S-1/Sarjana"
 PENDIDIKAN = "S-1 INFORMATIKA"
+UMUR = 26
 
 HIDDEN_FIELD_LABELS = {
     "persyaratan": [
@@ -50,6 +51,7 @@ for item in formasi:
         not in [nama.strip() for nama in (item.get("group_pendidikan") or "").split("|")]
         or PENDIDIKAN
         not in [nama.strip() for nama in (item.get("nama_pendidikan") or "").split("|")]
+        or item.get("usia_max") < UMUR
     ):
         continue
 
