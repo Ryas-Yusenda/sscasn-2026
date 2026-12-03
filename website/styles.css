@@ -240,6 +240,36 @@ h1 span {
   border-radius: 10px;
 }
 
+.agency-table-scroll,
+.agency-pill-list {
+  scrollbar-color: #9db8a8 #edf3ef;
+  scrollbar-width: thin;
+}
+
+.agency-table-scroll::-webkit-scrollbar,
+.agency-pill-list::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.agency-table-scroll::-webkit-scrollbar-track,
+.agency-pill-list::-webkit-scrollbar-track {
+  background: #edf3ef;
+  border-radius: 999px;
+}
+
+.agency-table-scroll::-webkit-scrollbar-thumb,
+.agency-pill-list::-webkit-scrollbar-thumb {
+  background: #9db8a8;
+  border: 2px solid #edf3ef;
+  border-radius: 999px;
+}
+
+.agency-table-scroll::-webkit-scrollbar-thumb:hover,
+.agency-pill-list::-webkit-scrollbar-thumb:hover {
+  background: #6f9580;
+}
+
 .agency-table {
   width: 100%;
   border-collapse: collapse;
@@ -285,6 +315,15 @@ h1 span {
   border-top: 0;
 }
 
+.agency-table-text,
+.agency-pill-text {
+  display: block;
+}
+
+.agency-table-text {
+  white-space: nowrap;
+}
+
 .agency-table tbody tr:hover {
   background: #f8faf8;
 }
@@ -304,14 +343,15 @@ h1 span {
 
 .agency-pill-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 5px;
+  overflow-x: auto;
 }
 
 .agency-pill {
   display: inline-flex;
+  flex: 0 0 auto;
   align-items: center;
-  max-width: 100%;
   padding: 4px 9px;
   color: var(--green);
   background: var(--green-light);
@@ -321,7 +361,12 @@ h1 span {
   font-size: 10px;
   line-height: 1.4;
   text-align: left;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
+}
+
+.agency-pill-text {
+  min-width: 0;
+  white-space: nowrap;
 }
 
 button.agency-pill {

@@ -488,7 +488,10 @@ function populateAgencySummary(displayedFormasi) {
     numberCell.textContent = formatNumber(index + 1);
 
     const agencyCell = document.createElement('td');
-    agencyCell.textContent = agency.toLocaleUpperCase('id-ID');
+    const agencyText = document.createElement('span');
+    agencyText.className = 'agency-table-text';
+    agencyText.textContent = agency.toLocaleUpperCase('id-ID');
+    agencyCell.append(agencyText);
 
     const formasiCell = document.createElement('td');
     formasiCell.className = 'agency-formasi-cell';
@@ -540,7 +543,10 @@ function populateJabatanSummary(displayedFormasi) {
     numberCell.textContent = formatNumber(index + 1);
 
     const jabatanCell = document.createElement('td');
-    jabatanCell.textContent = jabatan.toLocaleUpperCase('id-ID');
+    const jabatanText = document.createElement('span');
+    jabatanText.className = 'agency-table-text';
+    jabatanText.textContent = jabatan.toLocaleUpperCase('id-ID');
+    jabatanCell.append(jabatanText);
 
     const instansiCell = document.createElement('td');
     const instansiList = document.createElement('div');
@@ -556,7 +562,10 @@ function populateJabatanSummary(displayedFormasi) {
       if (!agency) {
         const pill = document.createElement('span');
         pill.className = 'agency-pill';
-        pill.textContent = label;
+        const pillText = document.createElement('span');
+        pillText.className = 'agency-pill-text';
+        pillText.textContent = label;
+        pill.append(pillText);
         instansiList.append(pill);
         continue;
       }
@@ -564,7 +573,10 @@ function populateJabatanSummary(displayedFormasi) {
       const pill = document.createElement('button');
       pill.className = 'agency-pill';
       pill.type = 'button';
-      pill.textContent = label;
+      const pillText = document.createElement('span');
+      pillText.className = 'agency-pill-text';
+      pillText.textContent = label;
+      pill.append(pillText);
       pill.setAttribute('aria-label', `Tampilkan formasi dari ${label}`);
       pill.addEventListener('click', () => {
         elements.agency.value = agency;
