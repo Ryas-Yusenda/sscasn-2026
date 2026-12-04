@@ -1,4 +1,4 @@
-const CACHE_NAME = 'formasi-informatika-4';
+const CACHE_NAME = 'formasi-informatika-5.0.0';
 
 const APP_ASSETS = [
   './',

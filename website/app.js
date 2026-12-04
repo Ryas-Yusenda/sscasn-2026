@@ -397,6 +397,7 @@ function updateResults() {
 
   const sortBy = elements.sort.value;
   matches.sort((a, b) => {
+    if (a.is_hidden !== b.is_hidden) return a.is_hidden === true ? 1 : -1;
     if (sortBy === 'education') {
       return (
         countEducationOptions(a) - countEducationOptions(b) ||
@@ -510,10 +511,15 @@ function populateJabatanSummary(displayedFormasi) {
   const totals = new Map();
   for (const item of displayedFormasi) {
     const jabatan = item.nama_jabatan || 'Jabatan tidak dicantumkan';
-    const total = totals.get(jabatan) || { formasi: 0, kebutuhan: 0, instansi: new Set() };
+    const total = totals.get(jabatan) || { formasi: 0, kebutuhan: 0, instansi: new Set(), salaryMidpoints: [] };
     total.formasi += 1;
     total.kebutuhan += Number(item.jumlah) || 0;
     total.instansi.add(item.instansi || null);
+    const minimum = Number(item.penghasilan_min);
+    const maximum = Number(item.penghasilan_max);
+    if (Number.isFinite(minimum) && minimum > 0 && Number.isFinite(maximum) && maximum > 0) {
+      total.salaryMidpoints.push((minimum + maximum) / 2);
+    }
     totals.set(jabatan, total);
   }
 
@@ -529,7 +535,7 @@ function populateJabatanSummary(displayedFormasi) {
   if (rows.length === 0) {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 5;
+    cell.colSpan = 6;
     cell.textContent = 'Tidak ada data jabatan.';
     row.append(cell);
     elements.jabatanSummaryBody.append(row);
@@ -590,11 +596,22 @@ function populateJabatanSummary(displayedFormasi) {
     formasiCell.className = 'agency-formasi-cell';
     formasiCell.textContent = formatNumber(value.formasi);
 
+    const salaryCell = document.createElement('td');
+    salaryCell.className = 'agency-salary-cell';
+    if (value.salaryMidpoints.length === 0) {
+      salaryCell.textContent = 'Tidak dicantumkan';
+    } else {
+      const averageSalary =
+        value.salaryMidpoints.reduce((total, salary) => total + salary, 0) /
+        value.salaryMidpoints.length;
+      salaryCell.textContent = formatSalary(Math.round(averageSalary));
+    }
+
     const openingCell = document.createElement('td');
     openingCell.className = 'agency-opening-cell';
     openingCell.textContent = formatNumber(value.kebutuhan);
 
-    row.append(numberCell, jabatanCell, instansiCell, formasiCell, openingCell);
+    row.append(numberCell, jabatanCell, instansiCell, formasiCell, salaryCell, openingCell);
     elements.jabatanSummaryBody.append(row);
   }
 }

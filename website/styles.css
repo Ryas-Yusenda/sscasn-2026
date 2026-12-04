@@ -298,6 +298,13 @@ h1 span {
   text-align: right;
 }
 
+.agency-table .salary-column,
+.agency-table td.agency-salary-cell {
+  width: 180px;
+  text-align: right;
+  white-space: nowrap;
+}
+
 .agency-table .opening-column,
 .agency-table td.agency-opening-cell {
   width: 245px;
