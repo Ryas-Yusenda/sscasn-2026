@@ -563,7 +563,7 @@ function populateJabatanSummary(displayedFormasi) {
 
   const rows = [...totals.entries()].sort(
     ([jabatanA, valueA], [jabatanB, valueB]) =>
-      valueB.kebutuhan - valueA.kebutuhan || jabatanA.localeCompare(jabatanB, 'id'),
+      valueB.formasi - valueA.formasi || jabatanA.localeCompare(jabatanB, 'id'),
   );
   elements.jabatanSummaryBody.replaceChildren();
 
@@ -608,7 +608,7 @@ function populateJabatanSummary(displayedFormasi) {
     openingCell.className = 'agency-opening-cell';
     openingCell.textContent = formatNumber(value.kebutuhan);
 
-    row.append(numberCell, jabatanCell, formasiCell, salaryCell, openingCell);
+    row.append(numberCell, jabatanCell, formasiCell, openingCell, salaryCell);
     elements.jabatanSummaryBody.append(row);
   }
 }
