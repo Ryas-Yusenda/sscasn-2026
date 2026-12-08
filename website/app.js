@@ -547,10 +547,9 @@ function populateJabatanSummary(displayedFormasi) {
   const totals = new Map();
   for (const item of displayedFormasi) {
     const jabatan = item.nama_jabatan || 'Jabatan tidak dicantumkan';
-    const total = totals.get(jabatan) || { formasi: 0, kebutuhan: 0, instansi: new Set(), salaryMidpoints: [] };
+    const total = totals.get(jabatan) || { formasi: 0, kebutuhan: 0, salaryMidpoints: [] };
     total.formasi += 1;
     total.kebutuhan += Number(item.jumlah) || 0;
-    total.instansi.add(item.instansi || null);
     const minimum = Number(item.penghasilan_min);
     const maximum = Number(item.penghasilan_max);
     if (Number.isFinite(minimum) && minimum > 0 && Number.isFinite(maximum) && maximum > 0) {
@@ -571,7 +570,7 @@ function populateJabatanSummary(displayedFormasi) {
   if (rows.length === 0) {
     const row = document.createElement('tr');
     const cell = document.createElement('td');
-    cell.colSpan = 6;
+    cell.colSpan = 5;
     cell.textContent = 'Tidak ada data jabatan.';
     row.append(cell);
     elements.jabatanSummaryBody.append(row);
@@ -589,44 +588,6 @@ function populateJabatanSummary(displayedFormasi) {
     jabatanText.className = 'agency-table-text';
     jabatanText.textContent = jabatan.toLocaleUpperCase('id-ID');
     jabatanCell.append(jabatanText);
-
-    const instansiCell = document.createElement('td');
-    const instansiList = document.createElement('div');
-    instansiList.className = 'agency-pill-list';
-    const agencies = [...value.instansi].sort((agencyA, agencyB) =>
-      (agencyA || 'Instansi tidak dicantumkan').localeCompare(
-        agencyB || 'Instansi tidak dicantumkan',
-        'id',
-      ),
-    );
-    for (const agency of agencies) {
-      const label = agency || 'Instansi tidak dicantumkan';
-      if (!agency) {
-        const pill = document.createElement('span');
-        pill.className = 'agency-pill';
-        const pillText = document.createElement('span');
-        pillText.className = 'agency-pill-text';
-        pillText.textContent = label;
-        pill.append(pillText);
-        instansiList.append(pill);
-        continue;
-      }
-
-      const pill = document.createElement('button');
-      pill.className = 'agency-pill';
-      pill.type = 'button';
-      const pillText = document.createElement('span');
-      pillText.className = 'agency-pill-text';
-      pillText.textContent = label;
-      pill.append(pillText);
-      pill.setAttribute('aria-label', `Tampilkan formasi dari ${label}`);
-      pill.addEventListener('click', () => {
-        elements.agency.value = agency;
-        updateResults();
-      });
-      instansiList.append(pill);
-    }
-    instansiCell.append(instansiList);
 
     const formasiCell = document.createElement('td');
     formasiCell.className = 'agency-formasi-cell';
@@ -647,7 +608,7 @@ function populateJabatanSummary(displayedFormasi) {
     openingCell.className = 'agency-opening-cell';
     openingCell.textContent = formatNumber(value.kebutuhan);
 
-    row.append(numberCell, jabatanCell, instansiCell, formasiCell, salaryCell, openingCell);
+    row.append(numberCell, jabatanCell, formasiCell, salaryCell, openingCell);
     elements.jabatanSummaryBody.append(row);
   }
 }
