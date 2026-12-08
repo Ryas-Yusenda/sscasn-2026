@@ -14,17 +14,21 @@ HIDDEN_FIELD_LABELS = {
         r"body mass index",
     ],
     "lokasi_formasi": [
+        r"\| Universitas",
+        r"\| Politeknik",
         r"papua",
         r"Badan Intelijen Negara \|",
         r"Badan Gizi Nasional \| KPPG Kelas I (?!Sumatera Utara\b)[^|]+ \|",
         r"Kementerian Kehutanan \| (?!.*\bSumatera Utara\b).*Tata Usaha",
+        r"Provinsi (?!Sumatera Utara\b).*",
     ],
     "nama_pendidikan": [
         r"S-1 ILMU KESEJAHTERAAN SOSIAL",
       ],
     "nama_jabatan": [
-        r"Penata Perizinan Ahli Pertama",
-        r"PENELAAH TEKNIS KEBIJAKAN",
+        r"Penata Perizinan Ahli Pertama", #Fungsional
+        r"Penelaah Teknis Kebijakan", #Pelaksana
+        r"Penata Kelola Sistem dan Teknologi Informasi", #Pelaksana
     ],
 }
 

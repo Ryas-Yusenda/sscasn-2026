@@ -5265,7 +5265,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Tengah"
+            ]
         },
         {
             "id": "05245164-0050-4dcf-9d5f-c68fa32221d1",
@@ -5397,7 +5400,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Riau"
+            ]
         },
         {
             "id": "2d834bb5-44c8-42fa-b0ce-a2d73fcf3b1f",
@@ -5441,7 +5447,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sumatera Selatan"
+            ]
         },
         {
             "id": "34445891-8144-4a9c-9c27-51faff4d9067",
@@ -5485,7 +5494,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Aceh"
+            ]
         },
         {
             "id": "3637d71e-1277-4d98-8a9a-0877ba5b1132",
@@ -5529,7 +5541,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Nusa Tenggara Barat"
+            ]
         },
         {
             "id": "3658dfda-bf11-4fb4-93b7-12113e05f1a8",
@@ -5573,7 +5588,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Timur"
+            ]
         },
         {
             "id": "3c0f0afe-7baa-4fd2-aeb4-3dd09896240f",
@@ -5617,7 +5635,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kepulauan Riau"
+            ]
         },
         {
             "id": "42e4fc89-9b36-4771-bf8c-c78be6558d98",
@@ -5663,7 +5684,8 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
-                "lokasi_formasi: Papua"
+                "lokasi_formasi: Papua",
+                "lokasi_formasi: Provinsi Papua"
             ]
         },
         {
@@ -5708,7 +5730,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi DI Yogyakarta"
+            ]
         },
         {
             "id": "6526c835-307e-4f15-a3f2-744ece07f909",
@@ -5752,7 +5777,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Barat"
+            ]
         },
         {
             "id": "6676f426-5a8c-4e5a-8573-5a53d304268c",
@@ -5798,7 +5826,8 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
-                "lokasi_formasi: Papua"
+                "lokasi_formasi: Papua",
+                "lokasi_formasi: Provinsi Papua Barat"
             ]
         },
         {
@@ -5843,7 +5872,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Tenggara"
+            ]
         },
         {
             "id": "6fdb9ce5-f31e-403a-9ebb-68995a9501e1",
@@ -5887,7 +5919,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Maluku Utara"
+            ]
         },
         {
             "id": "7125d045-7606-4f75-a90a-c546a07f1a5e",
@@ -5931,7 +5966,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jawa Timur"
+            ]
         },
         {
             "id": "7c206c2e-3e18-4666-8906-2cfc2e39b48a",
@@ -5975,7 +6013,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jawa Barat"
+            ]
         },
         {
             "id": "8797301a-0d05-4020-8132-e4048973b259",
@@ -6019,7 +6060,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jawa Tengah"
+            ]
         },
         {
             "id": "88028451-5cf4-4c68-a729-cb015531da48",
@@ -6063,7 +6107,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Banten"
+            ]
         },
         {
             "id": "8a88dcd4-9c2a-469b-9d60-f4be5c531de7",
@@ -6107,7 +6154,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Utara"
+            ]
         },
         {
             "id": "8aa1dbc9-0587-4e5e-b8f8-3ef6e3ab4b2c",
@@ -6151,7 +6201,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Selatan"
+            ]
         },
         {
             "id": "98c596c4-5651-44c3-8f4c-2894545309f4",
@@ -6195,7 +6248,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Barat"
+            ]
         },
         {
             "id": "a0d3b239-5510-4538-af9e-e7e0fc4af516",
@@ -6239,7 +6295,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Nusa Tenggara Timur"
+            ]
         },
         {
             "id": "a98d4f8b-8243-4caa-af7b-ccda3fdfa9a6",
@@ -6283,7 +6342,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Lampung"
+            ]
         },
         {
             "id": "ac74365a-acba-4979-82c1-3e05a1ea4b92",
@@ -6327,7 +6389,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Utara"
+            ]
         },
         {
             "id": "b2fe03c6-3dd3-4df4-a364-8cd19e417c3e",
@@ -6371,7 +6436,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi DKI Jakarta"
+            ]
         },
         {
             "id": "b3927240-59c8-4f83-88c9-de79ee731ceb",
@@ -6415,7 +6483,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kepulauan Bangka Belitung"
+            ]
         },
         {
             "id": "ba817143-f246-471b-a897-2f690946f494",
@@ -6459,7 +6530,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jambi"
+            ]
         },
         {
             "id": "bba1dbab-a6a3-4bd1-94b6-686e1c5bff64",
@@ -6503,7 +6577,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sumatera Barat"
+            ]
         },
         {
             "id": "d1f19a2d-3f67-42c0-80cc-fa1e043db9ae",
@@ -6547,7 +6624,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Gorontalo"
+            ]
         },
         {
             "id": "e922c451-42d9-48d2-b03e-8b0c1732c30f",
@@ -6591,7 +6671,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Tengah"
+            ]
         },
         {
             "id": "eb33f5c6-a084-4741-bc5c-8224afba86d4",
@@ -6635,7 +6718,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Bengkulu"
+            ]
         },
         {
             "id": "f7ec5dc2-66c6-445a-8928-c6c7be536840",
@@ -6679,7 +6765,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Maluku"
+            ]
         },
         {
             "id": "fdb35457-97c0-46cd-9d9b-5a3aeff2e143",
@@ -6723,7 +6812,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Bali"
+            ]
         },
         {
             "id": "fe99ff3b-a062-448c-acd9-4ee12a9e5196",
@@ -6767,7 +6859,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Selatan"
+            ]
         },
         {
             "id": "4adfaeaa-c96f-4e78-ad64-d1f24cb5da55",
@@ -17937,7 +18032,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | POLITEKNIK"
+            ]
         },
         {
             "id": "0ed406b0-597b-4d9b-988b-b054a6eeda01",
@@ -18982,7 +19080,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sumatera Barat | Subbagian Umum, Balai GTK Provinsi Sumatera Barat, Kemendikdasmen",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "2c1a8af3-d97b-4efd-bb4a-2a0dc0208dcf",
@@ -19038,6 +19140,7 @@
             "is_hidden": true,
             "is_hidden_reason": [
                 "lokasi_formasi: Papua",
+                "lokasi_formasi: Provinsi Papua Barat",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -19094,7 +19197,8 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
-                "lokasi_formasi: Papua"
+                "lokasi_formasi: Papua",
+                "lokasi_formasi: Provinsi Papua Barat | Subbagian Umum"
             ]
         },
         {
@@ -19148,7 +19252,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "50e55f8f-9f1f-4d36-979c-7744f2eeca6e",
@@ -19201,7 +19308,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Utara | Subbagian Umum",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "54dc0543-5bd1-4c21-a47c-96afd5aab68c",
@@ -19254,7 +19365,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jawa Timur | Bagian Umum, Balai Besar GTK Provinsi Jawa Timur, Kemendikdasmen",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "891cc833-3c72-42c8-9d9e-6846d63e1942",
@@ -19307,7 +19422,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Lampung | Subbagian Umum, Balai GTK Provinsi Lampung, Kemendikdasmen",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "94bafc5a-93f4-45f9-9860-47aa868e5880",
@@ -19360,7 +19479,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "9ba07f90-c028-4b44-8eba-3caca2ced996",
@@ -19413,7 +19535,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi D.I. Yogyakarta | Bagian Umum, Balai Besar GTK Provinsi D.I. Yogyakarta, Kemendikdasmen",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "9c623a86-de03-4827-a5f5-f8a0f770d124",
@@ -19466,7 +19592,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Barat | Subbagian Umum",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "a6bd1140-cb04-4278-b3b9-9024e71c1a83",
@@ -19519,7 +19649,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Riau | Subbagian Umum, Balai GTK Provinsi Riau, Kemendikdasmen",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "af87c930-e23e-4c53-9ba3-0c605166fa08",
@@ -19572,7 +19706,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Tengah | Subbagian Umum",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "c46c8d7a-8d25-41bb-88a3-7996aa865f67",
@@ -19625,7 +19763,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Jambi | Subbagian Umum",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "f851fd53-8046-4e39-b933-5ccf8cff73ea",
@@ -19678,7 +19820,11 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Nusa Tenggara Barat | Subbagian Umum",
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "04e632fa-bae2-460a-b55e-d70374275c58",
@@ -19722,7 +19868,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "07fe090d-4b1a-4345-a519-ab6d44a89b41",
@@ -19766,7 +19915,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "0f64652f-6f5e-4a2d-a9a6-aa32039e7d1d",
@@ -19810,7 +19962,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Politeknik"
+            ]
         },
         {
             "id": "12b6faff-de97-4469-a386-2917f4826278",
@@ -19854,7 +20009,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "1a5ebfe2-bdc7-4e53-a972-3d4d008f79df",
@@ -19909,6 +20067,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Barat | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -19954,7 +20113,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "25711de7-ed05-47e8-bce4-36af65f69365",
@@ -20010,6 +20172,7 @@
             "is_hidden": true,
             "is_hidden_reason": [
                 "lokasi_formasi: Papua",
+                "lokasi_formasi: Provinsi Papua Barat | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -20099,7 +20262,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "49c140b1-83f5-43db-ad05-c2e06646fa39",
@@ -20143,7 +20309,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "56801e9c-4af7-47b9-94d4-29eb41c11c1e",
@@ -20231,7 +20400,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "64e85f18-1216-4371-813c-fe1f81027b5b",
@@ -20275,7 +20447,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "672c6248-6921-4705-81ad-20dbf85d3178",
@@ -20330,6 +20505,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Sulawesi Tenggara | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -20386,6 +20562,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kalimantan Utara | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -20475,7 +20652,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "75de5173-8e93-4c90-b07e-320c54155fdb",
@@ -20654,7 +20834,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "956abd5d-3fa8-4be3-9a34-d676a33734d5",
@@ -20709,6 +20892,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Nusa Tenggara Timur | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -20798,7 +20982,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         },
         {
             "id": "cb740b79-6ead-4bcd-a00b-1ae79a21c69d",
@@ -20842,7 +21029,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Politeknik"
+            ]
         },
         {
             "id": "d35c289e-965a-4941-9025-ebd1e2336703",
@@ -20897,6 +21087,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Kepulauan Bangka Belitung | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -20989,7 +21180,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "lokasi_formasi: | Universitas"
+            ]
         },
         {
             "id": "ff124ea0-8cc1-4d15-b1bf-972232c8897c",
@@ -21044,6 +21238,7 @@
             ],
             "is_hidden": true,
             "is_hidden_reason": [
+                "lokasi_formasi: Provinsi Bengkulu | Subbagian Tata Usaha",
                 "nama_jabatan: PENELAAH TEKNIS KEBIJAKAN"
             ]
         },
@@ -21142,7 +21337,10 @@
                     "lokasi_formasi_id": null
                 }
             ],
-            "is_hidden": false
+            "is_hidden": true,
+            "is_hidden_reason": [
+                "nama_jabatan: PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI"
+            ]
         }
     ],
     "all_agencies": [
