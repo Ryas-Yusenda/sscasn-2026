@@ -335,6 +335,38 @@ h1 span {
   background: #f8faf8;
 }
 
+.zero-formasi-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 3px 0;
+  color: var(--green);
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.zero-formasi-toggle:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+.zero-formasi-chevron {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 160ms ease;
+}
+
+.zero-formasi-toggle[aria-expanded='true'] .zero-formasi-chevron {
+  transform: rotate(225deg) translateY(-2px);
+}
+
 .agency-formasi-cell {
   color: #64766e !important;
   font-variant-numeric: tabular-nums;

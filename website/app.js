@@ -25,6 +25,7 @@ const elements = {
 
 let formasi = [];
 let allAgencies = [];
+let showZeroFormasiAgencies = false;
 
 const FIELD_LABELS = {
   event_id: 'ID Seleksi',
@@ -482,6 +483,8 @@ function populateAgencySummary(displayedFormasi) {
     return;
   }
 
+  const rowsWithFormasi = [];
+  const rowsWithoutFormasi = [];
   for (const [index, [agency, value]] of rows.entries()) {
     const row = document.createElement('tr');
     const numberCell = document.createElement('td');
@@ -503,7 +506,40 @@ function populateAgencySummary(displayedFormasi) {
     openingCell.textContent = `${formatNumber(value.dibuka)} (${formatPercent(value.dibuka, totalOpenings)}%)`;
 
     row.append(numberCell, agencyCell, formasiCell, openingCell);
-    elements.agencySummaryBody.append(row);
+    (value.formasi === 0 ? rowsWithoutFormasi : rowsWithFormasi).push(row);
+  }
+
+  elements.agencySummaryBody.append(...rowsWithFormasi);
+
+  if (rowsWithoutFormasi.length > 0) {
+    const toggleRow = document.createElement('tr');
+    const toggleCell = document.createElement('td');
+    toggleCell.colSpan = 4;
+
+    const toggleButton = document.createElement('button');
+    toggleButton.className = 'zero-formasi-toggle';
+    toggleButton.type = 'button';
+    toggleButton.setAttribute('aria-expanded', String(showZeroFormasiAgencies));
+
+    const chevron = document.createElement('span');
+    chevron.className = 'zero-formasi-chevron';
+    chevron.setAttribute('aria-hidden', 'true');
+
+    const label = document.createElement('span');
+    label.textContent = `${showZeroFormasiAgencies ? 'Sembunyikan' : 'Tampilkan'} ${formatNumber(rowsWithoutFormasi.length)} instansi tanpa formasi`;
+
+    toggleButton.append(chevron, label);
+    toggleButton.addEventListener('click', () => {
+      showZeroFormasiAgencies = !showZeroFormasiAgencies;
+      updateResults();
+    });
+    toggleCell.append(toggleButton);
+    toggleRow.append(toggleCell);
+    elements.agencySummaryBody.append(toggleRow);
+
+    if (showZeroFormasiAgencies) {
+      elements.agencySummaryBody.append(...rowsWithoutFormasi);
+    }
   }
 }
 
