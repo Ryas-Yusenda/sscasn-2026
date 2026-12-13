@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e96824">
+  <meta name="theme-color" content="#d8dbe2">
   <meta name="description" content="Jelajahi formasi CPNS untuk pendidikan S-1 Informatika.">
   <title>Formasi Informatika</title>
   <link rel="manifest" href="./manifest.webmanifest">
@@ -23,28 +23,47 @@
       <span class="brand-mark" aria-hidden="true">F</span>
       <span>Formasi<span class="brand-accent">Informatika</span></span>
     </a>
+    <nav class="primary-nav" aria-label="Navigasi utama">
+      <a href="#summary">Ringkasan</a>
+      <a href="#results">Daftar formasi</a>
+    </nav>
     <span class="header-tag">CPNS · UMUM</span>
   </header>
 
   <main>
     <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow">SELEKSI CASN NASIONAL 2026</p>
-      <h1 id="page-title">Temukan formasi<br><span>yang cocok untukmu.</span></h1>
-      <p class="intro-copy">Daftar formasi untuk pendidikan S-1 Informatika. Cari posisi, instansi, atau lokasi penempatan.</p>
-      <div class="summary" aria-live="polite">
-        <div class="summary-item">
-          <strong id="result-count">—</strong>
-          <span>formasi ditemukan</span>
-        </div>
-        <div class="summary-divider" aria-hidden="true"></div>
-        <div class="summary-item">
-          <strong id="vacancy-count">—</strong>
-          <span>total kebutuhan</span>
-        </div>
+      <div class="intro-copy-block">
+        <p class="eyebrow">SELEKSI CASN NASIONAL 2026</p>
+        <h1 id="page-title">Temukan formasi<br><span>yang cocok untukmu.</span></h1>
+        <p class="intro-copy">Daftar formasi untuk pendidikan S-1 Informatika. Cari posisi, instansi, atau lokasi penempatan.</p>
       </div>
+      <aside class="summary-panel" aria-label="Ringkasan hasil formasi">
+        <p class="summary-label">Peluang karier, dirangkum untukmu</p>
+        <div class="summary" aria-live="polite">
+          <div class="summary-item">
+            <span class="summary-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="3"></rect><path d="M8 9h8M8 13h5"></path></svg>
+            </span>
+            <span class="summary-item-copy">
+              <strong id="result-count">—</strong>
+              <span>formasi ditemukan</span>
+            </span>
+          </div>
+          <div class="summary-divider" aria-hidden="true"></div>
+          <div class="summary-item">
+            <span class="summary-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19V9m8 10V5m8 14v-7"></path><path d="M2.5 19.5h19"></path></svg>
+            </span>
+            <span class="summary-item-copy">
+              <strong id="vacancy-count">—</strong>
+              <span>total kebutuhan</span>
+            </span>
+          </div>
+        </div>
+      </aside>
     </section>
 
-    <section class="agency-summary" aria-labelledby="agency-summary-title">
+    <section class="agency-summary" id="summary" aria-labelledby="agency-summary-title">
       <div class="agency-summary-heading">
         <div>
           <p class="eyebrow">RINGKASAN FORMASI</p>
